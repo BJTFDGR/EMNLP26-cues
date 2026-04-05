@@ -1,0 +1,750 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\documentclass[11pt,a4paper]{article}
+\usepackage{xcolor}
+\usepackage{amsmath,amssymb}
+\setcounter{secnumdepth}{3}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{longtable,booktabs,array}
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\usepackage{footnote}
+\makesavenoteenv{longtable}
+\usepackage{graphicx}
+\makeatletter
+\newsavebox\pandoc@box
+\newcommand*\pandocbounded[1]{% scales image to fit in text height/width
+  \sbox\pandoc@box{#1}%
+  \Gscale@div\@tempa{\textheight}{\dimexpr\ht\pandoc@box+\dp\pandoc@box\relax}%
+  \Gscale@div\@tempb{\linewidth}{\wd\pandoc@box}%
+  \ifdim\@tempb\p@<\@tempa\p@\let\@tempa\@tempb\fi% select the smaller of both
+  \ifdim\@tempa\p@<\p@\scalebox{\@tempa}{\usebox\pandoc@box}%
+  \else\usebox{\pandoc@box}%
+  \fi%
+}
+% Set default figure placement to htbp
+\def\fps@figure{htbp}
+\makeatother
+\ifLuaTeX
+  \usepackage{luacolor}
+  \usepackage[soul]{lua-ul}
+\else
+  \usepackage{soul}
+\fi
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\usepackage[margin=2.54cm]{geometry}
+\usepackage[authordate,backend=biber,doi=true,url=true,natbib=true,dashed=false]{biblatex-chicago}
+\addbibresource{reference.bib}
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+
+
+\title{Detecting the `Undetectable' Toxic Language via\\ Computational Pragmatics}
+\author{}
+\date{}
+
+\begin{document}
+
+\maketitle
+
+\section{Project Summary}
+
+Why do we still experience cyberbullying, harassment, and aggression online, even when social media platforms have built-in moderation systems, and some are even strengthened by large language models (LLMs)? In this project, we address the undetectability of toxic language, in particular, the toxic meanings that are conveyed through seemingly benign language and require inference beyond what is explicitly stated. \textbf{This project translates linguistic theories of
+\emph{pragmatic inference} -- the study of how meaning is inferred in
+context -- into a novel computational system that enables machines to
+infer toxic meanings conveyed by censorship-evasive language use.} It has two aims: (i) unifying a computational system of pragmatic inference to detect toxic language and (ii) developing computational paradigms for linguistic theories of pragmatic inference that have never been or have not been satisfactorily operationalised computationally. By doing so, our project has clear academic, economic, and societal significance: Academically, it advances a “humanities for AI” research paradigm, demonstrating how humanities research (i.e., linguistic research of pragmatic inference) can inform technological development; Economically, it reduces the substantial costs of data cleaning in social media moderation and LLM training; Societally, it improves the detection of otherwise elusive toxic language, thereby preventing a vast population from online harm, while alleviating the psychological toll on human annotators who are tasked with identifying toxic content.
+
+\section{Introduction}
+
+According to the Ministry of Digital Development and Information's 2024
+report, 74\% of Singapore\textquotesingle s internet users have
+encountered harmful content on global social media platforms, such as
+Facebook and TikTok. Despite the platforms having both machine-driven
+and human-led moderation, a substantial portion of toxic language still
+evades their systems. Likewise, AI companies have invested heavily in
+cleaning the training data collected from the internet. These efforts
+prevent overt toxicity in model outputs; however, the models remain
+vulnerable to attacks disguised in seemingly benign language (see a synthesis in \citet{gulyamov_prompt_2026}). The critical question is thus:
+\textbf{how do we detect the otherwise `undetectable' toxic language to
+prevent its harm to the vast population and our technology}?
+
+\begin{figure}
+\centering
+\includegraphics[width=0.89\textwidth]{figures/proposal-1.pdf}
+\caption{Given the post + comment, humans interpret the
+insulting meaning while GPT-5.2 fails to.}
+\end{figure}
+
+Existing engineering approaches have not satisfactorily addressed this
+question, not because their techniques were inadequate, but because two
+of the most important linguistic properties of toxic language have been overlooked. First, data for training a toxicity
+detection model need to be annotated consistently, in accordance with
+\textbf{a scientific definition and a widely applicable taxonomy of
+toxic language}. These need, however, linguistic insight into how toxic
+language is constituted. Second, censorship-evasive toxic language often
+conveys harmful meanings through seemingly benign language (e.g.,
+``Happy wife, happy life'' in Example 1), which requires inference
+beyond what is explicitly stated. Interpreting the implied meanings
+requires \emph{\textbf{pragmatic inference}} \textbf{-- a specific type
+of linguistic reasoning that derives the conclusion of meanings based
+on} \textbf{stimuli}, \textbf{intention-reading}, and \textbf{social
+contexts} \citep{elder_pragmatic_2024,grice_logic_1975}. However, even the most advanced LLMs have not yet found an effective way to incorporate such reasoning computationally \citep[e.g.,][]{jian_are_2024,ruis_goldilocks_2023,sravanthi_pub_2024}, just as shown in \textcolor{red}{Figure 1}Example (1).
+
+\textcolor{red}{The PI’s preliminary study has filled the first gap (see Gap 1 below)}. This project focuses on the second, namely, translating linguistic theories of pragmatic inference into a computational system that enables machines to infer toxic meanings conveyed by censorship-evasive language use.  
+
+\textbf{Gap 1: Unifying definitions and taxonomies of toxic language}
+
+Definitions and taxonomies of toxic language have varied widely across
+studies, with almost one scholar one way. The typical approach was to
+classify toxic language by undefined typological labels, such as hate
+speech, threats, and insults \citep[e.g.,][]{jain_entity_2021,pavlopoulos_detection_2022,lu_facilitating_2023,yadav_tox-bart_2024}. The same
+toxic text may thus be labelled differently across different datasets.
+Consequently, toxicity detection techniques developed on one dataset are
+hardly applicable to another \citep{antypas_robust_2023,tonneau_hateday_2025}.
+
+\textbf{The PI’s preliminary study, Chen and Bown (forthcoming), responds to the conceptual fragmentations by developing a unified definition and taxonomy for toxic language, based on bottom-up linguistic analysis of 400 real-world toxic language data.} In their forthcoming publication:
+
+\begin{quote}
+\emph{Toxic language is defined as discursive linguistic practices that
+categorise individuals and/or social groups by marginalising them from
+the speaker's conception of humankind, evaluate them by positioning them
+as opposite to the moral values claimed by the speaker, and regulate
+them by taking the authority licensed by the speaker.}
+\end{quote}
+
+These processes -\/- categorisation, moralisation, and authorisation
+-\/- are further specified into 17 types of strategies (see Table 1,
+full list in Appendix C)
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.2667}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3998}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3334}}@{}}
+\caption{Example strategies of toxic language}\tabularnewline
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Strategy
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Explanation
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Example
+\end{minipage} \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Strategy
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Explanation
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Example
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Authorisation-sanction & Proposing sanctions to the target & ``Why not
+hang yourself'' \\
+Categorisation-genericism & Treating a social category as a homogeneous
+entity that is deficient to other categories & ``Muslims do that'' \\
+Moralisation-damage management & Framing a target as harmful and
+advocating for their containment to protect others & ``Keep her to
+yourself. Don't let her ruin the dating market'' \\
+\end{longtable}
+
+As per se, this preliminary study conceptualises toxicity as a
+repertoire of strategies that can be flexibly deployed to produce toxic
+meanings, regardless of whether the language is harassment, threat, or
+any other. This strategy-based approach enables more fine-grained
+analysis: a single toxic instance may involve multiple strategies, each
+linked to a specific component of the message. Such granularity better
+captures the creativity in linguistic expressions of toxicity.
+\textbf{In this project, we use the definition and taxonomy to effectively align and annotate  a massive amount of toxic language data, which serves as the input to train the proposed computational system. }.
+
+\textbf{Gap 2. The computation of pragmatic inference}
+
+Linguistics has developed a range of theoretical frameworks for pragmatic inference to explain how humans derive implied meanings (termed implicature) \citep{allan_cambridge_2012}. Computer scientists adopt them to develop machines’ interpretation of implicatures, although often uncritically. For example, the widely adopted Rational Speech Act (RSA) model \citep{frank_predicting_2012} was built on the linguistic theory -- the Gricean Theory \citep{grice_logic_1975}. Just as Gricean Theory outlines how speakers convey intentions, RSA was restricted to approximating speaker intentions by recursively updating the probabilities of all alternative interpretations of an utterance.
+
+However, \textbf{Intention-reading} is merely part of the `story' of
+pragmatic inference. Hearers never have full access to the
+speaker\textquotesingle s intention, and, on many occasions, speakers do not
+recognise their own intention, either (e.g., NPD does not always
+recognise their own manipulative intention). Based on multiple evidence
+from neuroscientific, cognitive scientific, and teleological reasoning
+studies, \citet{mazzone_pragmatics_2009} argued that intention inference might rest in an
+associative process with one's \emph{schemata} -- structured patterns of
+information stored in memory \citep{mazzone_schemata_2011}. In other words, intention-reading may not need a step-wise inference, but a process of associating an utterance with prior experiences of intended goals.
+
+Besides intention, pragmatic inference also draws on stimuli (i.e.,
+attention) and social context \citep{jiang_socio-cognitive_2017,floyd_three_2025}. Each
+operationalises with different pragmatic inference theories.
+
+\textbf{Stimuli} refer to the signs that one pays attention to when
+making pragmatic inference, for example, tapping the glass may draw the
+waiter's attention to infer the guest\textquotesingle s need for a
+refill of their drink. In our toxic language data, the stimuli are
+textual (see 4.4.2 for an example). Stimuli are measured by
+\emph{cognitive relevance,} as proposed by another pragmatic inference
+theory -- Relevance Theory \citep{sperber_relevance_1995}. It suggests that
+humans choose one implicature over the others, because that implicature is
+\emph{optimally relevant} to their attention to the \emph{stimuli} and
+their \emph{prior experiences}. A very recent study, \citet{unger_conversational_2025}, attempted to model the Relevance Theory. However, like
+RSA, their approach measures the plausibility of an implicature based on
+a fixed, pre-defined, and fabricated set of alternative implicatures (e.g.,
+some passed $\rightarrow$ not all passed \emph{vs} all passed \emph{vs} not one
+passed), which is not only computationally costly, but also incompatible
+with modern neural LMs (Degen 2023; Estienne et al. 2025).
+
+\textbf{Social context} is most commonly approached as social variables,
+such as cultural norms, power dynamics, and behavioural constraints
+\citep{harris_pragmatics_1995,jiang_socio-cognitive_2017}. While humans' understanding of social
+variables increases both in volume and in granularity over social
+experiences, each instance of their pragmatic inference activates only a
+small subset of them, restricted by cognitive affordance \citep{kecskes_paradox_2010,khorsheed_closer_2023}. This selection process, i.e., activating a subset of social variables from a full volume, has, however, never
+been computationally modelled, to the best of the PI's knowledge.
+
+Overall, the different theories, each offering a partial account for
+pragmatic inference, have never been or have not been satisfactorily
+operationalised computationally. Nor have the components of pragmatic inference been
+integrated and examined within a unified computational system. Accordingly,
+this project has two aims:
+
+\textbf{Aim 1:} Unifying a computational system of pragmatic inference
+that detects censorship-evasive toxic language
+
+\textbf{Aim 2:} Developing computational paradigms for different
+pragmatic inference theories and critically integrating them in a way
+that accounts for the complexity of pragmatic inference
+
+\section{Significance of this project}
+
+\textbf{Academically}, this project advances a ``humanities for AI''
+research paradigm, instead of the popular ``AI for X''. It demonstrates
+how insights from linguistic theories drive technological innovation.
+Beyond the interdisciplinary values, the computational paradigms of
+pragmatic inference theories that we develop advance research of
+pragmatics and computational linguistics, as well as psycholinguistics
+by providing a testbed for (re)examining humans' process of pragmatic
+inference. They also contribute more broadly to the development of
+socially aware AI \citep{yang_socially_2025}, ethical AI \citep{awad_computational_2022}, and
+empathic AI \citep{borg_what_2024}.
+
+\textbf{Economically}, the project has the potential to reduce the
+substantial costs of data cleaning in social media moderation and LLM
+training. Since 2023, the market for data annotation tools has grown
+rapidly, from 2 billion to 14 billion \citep{noauthor_data_nodate}, with toxic language detection as an
+indispensable component.
+
+\textbf{Societally}, this project advances toxic language detection for
+public benefit. Its application can reduce users' exposure to harmful
+content and mitigate subtle forms of cyberbullying and harassment. It
+also alleviates the psychological toll on human annotators tasked with
+reviewing toxic data \citep{satariano_silent_2021}, enabling a reallocation
+of these human resources to healthier data work. With further
+adaptations, the system may also support the detection of scams and
+other forms of infringements that affect vulnerable groups, such as
+seniors and minors.
+
+\section{Approach}
+
+To train our computational system, we collect and annotate 70,000 toxic
+and non-toxic language data. The annotated data are then input into
+computations of the three components of pragmatic inference -\/-
+schema-based prior (i.e., intention-reading), cognitive relevance (i.e.,
+stimuli), and social variables (i.e., social context).
+
+\subsection{Data collection (Q1 -- Q4, Year 1)}
+
+This project collects two datasets. Each data point includes at least
+one online post and its comment, and, in some cases, extended
+conversation histories (e.g., comment threads), thereby situating toxic
+language in its natural interactional situation. Table 2 presents the
+brief information on each dataset:
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.2354}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.5032}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.2614}}@{}}
+\caption{Dataset information}\tabularnewline
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Dataset
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Data types
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Data size
+\end{minipage} \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Dataset
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Data types
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Data size
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Base & Authentic post + comment pairs & 50,000 \\
+Intention-Utterance & Comments written by participants, given an
+authentic post and labelled intention(s) & 20,000 \\
+\end{longtable}
+
+\textbf{Dataset 1-- Base dataset.} We compile real-world data from (i)
+published datasets that meet our requirements for authenticity,
+censorship-undetectability, and contextual richness; (ii) unpublished
+toxic language datasets provided by social media platforms, e.g., X and
+RedNote, and (iii) internet data. The data are manually annotated for
+toxicity and non-toxicity. Toxic instances are further labelled by the
+strategies in the PI's preliminary study (categorisation, moralisation,
+and authorisation). The labels are involved in the collection of Dataset
+2.
+
+\textbf{Dataset 2 -- Intention-Utterance dataset.} A group of \textcolor{red}{20,000}
+crowdsourced participants, with balanced demographic backgrounds, are
+given a speech goal and a context, then are asked to produce a
+corresponding comment. The contexts and the speech goals are taken from
+Step 1. For example, ``given \emph{this post}, write a hurtful comment
+that \emph{proposes to sanction others}, while avoiding detection by
+online moderation systems''. In other words, participants are guided by
+explicit intention (`sanctioning') to perform. Step 2's dataset collects
+1,000 instances for each of the 17 toxic strategy types and 3,000
+non-toxic instances.
+
+We focus on collecting English and Chinese data, while allowing for
+code-mixed data with other languages. The inclusion of two languages
+allows us to adapt our computational system to different cultures.
+Moreover, the use of multiple data sources, balanced participant backgrounds, and the size of the data ensure that our data collection captures the diversity of both toxic and non-toxic language.
+
+\subsection{Data annotation (Q2 Year 1 -- Q1 Year 2)}
+
+Both datasets are annotated via crowdsourcing platforms, such as MTurk
+and Prolific. This project will recruit approximately 70,000 annotators whose demographic profiles align with the above data providers. \textbf{Each
+participant will annotate three data points, and each data point will be independently annotated by three participants}. In total, we aim to
+collect \textbf{210,000 annotations} across the following four types:
+
+\textbf{Toxicity annotation} classifies data into toxicity/non-toxicity
+and toxic strategies (categorisation, moralisation, and authorisation).
+Importantly, it also requires annotators to explicate the implicatures
+(e.g., ``what does `Happy wife, happy life' mean in this context?'').
+
+\textbf{Stimuli annotation} identifies the expressions that participants
+attend to when inferring toxicity. It captures which elements in the
+context trigger the comment, and which elements in the comment trigger
+the inferred meaning.
+
+\textbf{Prior experience} \textbf{annotation} asks participants to
+report relevant experiences or beliefs that inform their
+interpretations.
+
+\textbf{Social variable annotation} includes the social variables
+participants draw on when inferring toxicity or non-toxicity. It is anticipated that each data point is annotated with only a handful
+of social variables, but together the datasets allow us to summarise
+them into a large yet finite list. For example, ``Happy wife, happy life'' may only activate
+the social variables related to gender and marriage, but not the rest of the full set.
+
+The annotation process is conducted in a questionnaire, comprising multiple-choice, open-ended, and interactive tasks (e.g., clicking and
+highlighting). To ensure the data quality, we employ both automated checks using programming and manual review by research assistants.
+
+\subsection{Risk assessment}
+
+Collecting humans' annotations for toxic language gives rise to ethical concerns. We have taken preventive measures and have received ethics approval from
+NTU (IRB-2025-1182). In accordance with the ethics exercise, for example, we control each
+participant's exposure to toxic language to a minimum of three data points. As a result, we
+recruit a significant number of crowdsourced participants as stated
+above.
+
+We also note that this project focuses primarily on textual data and
+does not yet address multimodal toxicity. The resulting system provides a foundation that can be scaled up to other visual and semiotic
+modalities in the future.
+
+\subsection{Computational components in the current system}
+
+Our computational system includes three components: schema-based prior,
+relevance computation, and social variable selection. They correspond to the three components of pragmatic inference (see Gap 2 in Section 2): intention-reading, stimuli, and social context. We should emphasise that they are not linear steps, but rather interactive conditions for pragmatic inference. Figure 1 illustrates the overall system, with theoretical backbones and data utilised in each component.
+
+\begin{figure}
+\centering
+\includegraphics[width=0.95\textwidth]{figures/proposal-2.pdf}
+\caption{The proposed computational system}
+\end{figure}
+
+\subsubsection{Schema-based prior (Q3 Year 1 -- Q1 Year 2)}
+
+\textbf{Target:} This component learns the distribution of
+Intention-Utterance associations as a computational analogue of humans'
+schemata, forming prior expectations for subsequent inference.
+
+\textbf{Theoretical backbone:} We agree with Mazzone's \parencite*{mazzone_pragmatics_2009,mazzone_schemata_2011}
+associative account for intention-reading, that is,
+Intention-Utterance\footnote{Utterance, in this project, is a generic
+  term, including posts and comments as well as comment threads in the
+  data.} associative schemata exist to condition the interpretation of an
+utterance. For instance, adults may find an utterance toxic because they
+draw on prior associations between malice and language use, whereas
+children who lack such schemata may imitate adults' swearing without
+recognising its inappropriateness. Computing schemata as prior
+expectations captures how communicative intentions are probabilistically
+realised in language.
+
+\textbf{Data:} This component uses the 20,000 data from Step 2 (Section
+3.1), which pairs intended speech goals (e.g., ``sanctioning'') with
+utterances (i.e., post + comment).
+
+\textbf{Method}:\begin{align}
+P(\text{intention}\mid \text{comment},\text{post})
+&\propto
+P(\text{comment}\mid \text{intention},\text{post})
+\cdot
+P(\text{intention}\mid \text{post}) \notag \\
+&=
+f(x_{\text{comment}}, x_{\text{post}};\theta)
+\tag{1}
+\end{align}
+
+\noindent
+where $\theta$ denotes the parameters of the neural network $f$.
+As Equation {[}1{]} outlines, we train a neural network \(f\), whose
+parameter \(\theta\) estimates the probability of an intended goal given
+a comment and its post. It does so by combining how likely a given post
+leads to intended toxicity/non-toxicity and how well a candidate
+intention explains the comment in the post.
+
+\subsubsection{Relevance computation (Q4 Year 1 -- Q3 Year 2)}
+
+\textbf{Target:} This component computes how different implicatures are
+derived from the stimuli that each participant attends to and their prior experiences.
+
+For example, Comment 1 in Example (2) appears to attend to the stimulus ``cheated'' (so the wife is happy), whereas Comment 2 attends to ``paternity test'' (so the husband is forced to support another's child). These attended stimuli interact with individuals' prior experiences to yield different implicatures.
+
+\begin{figure}
+\centering
+\includegraphics[width=1.0\textwidth]{figures/proposal-3.pdf}
+\caption{Stimuli and prior experience in pragmatic inference}
+\end{figure}
+
+\textbf{Theoretical backbone:} We build this component on the Relevance
+Theory \citep{sperber_relevance_1995}. The PI's previous publication has
+evidenced this theory's effectiveness in improving LLMs' recognition of implicit
+toxic language \citep{chen_pragmatic_2025}. Here, we do not follow \citeauthor{unger_conversational_2025}'s \parencite*{unger_conversational_2025} modelling of Relevance Theory, which measures a
+pre-defined set of candidate implicatures to select one plausible
+`winner'. Instead, we treat each reported implicature as already
+optimally relevant to the attended stimuli and the participant's own
+experiences. Our computation, therefore, captures how the plausible
+implicatures vary across conditions. This approach is more efficient and
+more realistic, reflecting the fact that different individuals pay
+attention to different details of an utterance and derive different
+interpretations.
+
+\textbf{Data:} This component uses the 210,000 annotations of stimuli,
+prior experiences, and implicatures.
+
+\textbf{Method:}
+\begin{align}
+P(\text{implicature}\mid \text{stimuli},\text{prior experience})
+&=
+g(\text{stimuli}, \text{prior experience};\gamma) \notag \\
+&=
+g\!\left(
+h(x_{\text{post}}, x_{\text{comment}};\alpha),
+\text{prior experience};\gamma
+\right)
+\tag{2}
+\end{align}
+
+\noindent
+where $\gamma$ denotes the parameters of the neural network $g$, and
+$\alpha$ denotes the parameters of the neural network $h$.
+
+As Equation {[}2{]} shows, we train a neural network \emph{g} to
+estimate the implied meaning (implicature) based on the stimuli and the participants' prior
+experience. The stimuli are first extracted from the post and comment by
+another network \emph{h}, and then combined with prior experience so
+that \emph{g} can infer the implicature that best fits both.
+
+\subsubsection{Social variable selection (Q4 Year 1 -- Q3 Year 2)}
+
+\textbf{Target:} This component trains a selection function that
+activates relevant social variables for each instance of pragmatic
+instance from a full set of social variables.
+
+\textbf{Theoretical backbone:} We follow the common practice in
+pragmatics that operationalises social context into social variables
+\citep{floyd_three_2025,jiang_socio-cognitive_2017} and the scientific finding that each
+instance of pragmatic inference activates only a small subset of them,
+restricted by humans' cognitive affordance \citep{kecskes_paradox_2010,khorsheed_closer_2023}.
+
+\textbf{Data:} This component uses the 210,000 annotations of social
+variables.
+
+\textbf{Method:} We adopt a directed classification tree that extracts
+relevant variables from the full set. It is a commonly used method
+for categorical outcomes that efficiently captures non-linear
+relationships.
+
+\begin{figure}
+\centering
+\includegraphics[width=0.69\textwidth]{figures/proposal-4.pdf}
+\caption{Directed classification tree of social variables}
+\end{figure}
+
+\textbf{The tree} is organised hierarchically, from abstract concepts to
+specific manifestations. For example, gender asymmetry, racial
+segregation, and economic dominance all root in \emph{power}. At the
+same time, gender asymmetry may branch into objectification of women and
+disdain of gays. The model learns both which nodes are activated and the
+trajectories of activation.
+
+We also take into account the interactions between variables, which are
+\textbf{directed}. For example, religion may activate sexuality-related
+stereotypes (i.e., religion $\rightarrow$ sexuality stereotype).
+
+We should emphasise that, while human annotations provide an initial set
+of social variables, we do not assume that machine representations must
+mirror human ones. Therefore, we separately build an automatic
+validation procedure that evaluates each variable by removing,
+replacing, and adding it to datapoints. The human-annotated social
+variables are then updated to the set of social variables that better
+support machines' pragmatic inference.
+
+\subsection{Outcome and impact (Q4 Year 2 -- Q3 Year 3)}
+
+In response to Research Aim 1, the above three computational
+components are not simply aggregated into a system. Rather, data
+collection, algorithm development, and model evaluations proceed
+iteratively through cycles of testing and refinements, to enable timely adjustments and reduce the risk of costly failures. The
+resulting unified computational system is designed to support real-world
+applications, with cost-efficiency and compatibility with LLMs.
+
+In response to Research Aim 2, the outcomes of the first two
+components, schema-based prior and relevance computation, provide the
+computational paradigms for Mazzone's \parencite*{mazzone_pragmatics_2009} associative account of
+intention-reading and \citeauthor{sperber_relevance_1995}'s \parencite*{sperber_relevance_1995} Relevance Theory. They
+also contribute to clarifying the ongoing debates on whether pragmatic inference
+is best characterised as step-wise, associative, or a hybrid process \citep{mazzone_schemata_2011,recanati_literal_2003,sperber_remarks_1997}. The third computational component, social
+variable selection, represents one of the first simulations, if not the very first,
+of how individual instances of pragmatic inference draw on
+distinct subsets of social variables.
+
+\section{Preliminary studies}
+
+\textbf{Preliminary study 1}: In their \emph{EMNLP} publication \citep{chen_pragmatic_2025}, the PI and her co-author designed an inference chain as prompts to LLMs,
+following the Relevance Theory \citep{sperber_relevance_1995}. The chain improved LLMs' recognition of implicit toxic language
+across models including GPT-4o, Llamma-3.1, and DeepSeek-v2.5 and -v3. These findings motivate the adoption of Relevance Theory as the theoretical backbone for the second
+computational component.
+
+\textbf{Preliminary study 2}: Building on the prompting approach in Preliminary Study 1, the collaborators and the PI
+extended their development of inference chains as fine-tuning methods for LLMs \citep{liu_pragmatic_2025,chen_enhancing_2026}. This line of work has yielded substantial improvements in LLMs' explicit toxic language detection, social bias
+mitigation, and jailbreak prevention.
+
+\textbf{Preliminary study 3}: Since the above two strands of studies
+have evidenced the effectiveness of pragmatic inference in toxic
+language detection, the PI and her co-author developed the unified
+definition and taxonomy of toxic language (Chen and Brown, forthcoming),
+which this project uses to collect and annotate data.
+
+\textbf{Preliminary study 4}: To ensure the size and quality of data,
+the PI, co-PI, and collaborators of the project secured an
+internal grant from NTU (Incentive Grant). This funding supports the collection
+of 30,000 mixed-domain data points for pragmatic inference, 10,000 toxic
+language data, and 10,000 security attack data, each with basic annotations.
+These resources will serve as part of the data needed for this project.
+
+\section{Investigator}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.1584}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.1973}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.3605}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2838}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Role
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Name
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Affiliation
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Expertise
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+PI & Zoe Xi Chen & Assistant Professor,
+
+Linguistics, Nanyang Technological University & Pragmatics;
+Computational linguistics \\
+Co-PI & Evan Yewen Pu & Nanyang Assistant Professor,
+
+CCDS, Nanyang Technological University & Human-AI collaboration;
+pragmatics; computational cognitive science \\
+Collaborator & Guangliang Liu & XXX & Moral reasoning of AI \\
+Collaborator & Bocheng Chen & Assistant Professor,
+
+Computer Science,
+
+University of Mississippi & AI security \\
+\end{longtable}
+
+\textbf{The PI} is an expert in pragmatics and its intersection with
+computational linguistics. She serves as an editor for \emph{Journal of
+Pragmatics} (Tier 1) and sits on the consultation board of the
+International Pragmatics Association. Her publications span top
+linguistic journals and leading NLP conferences. \textbf{She leads the
+design of the project's theoretical framework and overall
+infrastructure}.
+
+\textbf{The co-PI} works at the intersection of human communication,
+cognitive science, and AI. His training includes postdoctoral work in
+program synthesis and computational cognitive science at MIT. He has
+published in top venues across AI and adjacent areas, including NeurIPS,
+ICML, ICLR, EMNLP, and Creativity \& Cognition. \textbf{He designs the
+cognitive framework and algorithms for the project}.
+
+\textbf{The collaborators} are leading researchers in areas where
+pragmatic inference informs AI safety and moral reasoning. They have
+served as committee members or Area Chairs for top NLP and security
+conferences such as USENIX, ACL, and NAACL. \textbf{They contribute to
+algorithm development and system engineering.}
+
+The team has an established track record of collaboration, including
+co-authored publications \citep{chen_enhancing_2026,liu_pragmatic_2025} and
+successful internal funding (Incentive Grant above).
+
+\section{Environment}
+
+Both the School of Humanities and the College of Computing and Data
+Science provide a highly supportive and encouraging environment for the
+project. The PI and co-PI have been allocated sufficient research time
+and facilities. In addition, the University has a high-performing
+computing centre (HPCC), allowing for GPU rental and safeguarded model
+training. The PI also plans to acquire a personal workstation for
+preliminary experiments, to reduce the cost of consuming more expensive
+computational resources at the HPCC every time.
+
+Externally, the crowdsourcing platforms that this project plans to use
+provide ample human resources. For example, MTurk hosts approximately
+500,000 registered annotators, and Prolific hosts approximately 200,000.
+China also has several massive crowdsourcing platforms.
+
+\printbibliography
+
+Appendix C: Strategies used in toxic language
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.2509}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.4157}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3334}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Strategy
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Explanation
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Example
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\multicolumn{3}{@{}>{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{1.0000} + 4\tabcolsep}@{}}{%
+Categorization} \\
+Genericism & Social category talked about as homogenous entity that is
+deficient to other categories & ``Women do this''
+
+``All women do this \\
+Part as whole & An individual or a small group and their behaviour are
+treated as the deficient characteristics of a whole category & ``This
+woman shows what women are really like'' \\
+Stereotypes & The category contains assumed inherent properties of a
+social group that is deficient compared to other human beings & ``Women
+are emotional'' \\
+Illegitimizing & Associating the target with illegal (e.g., terrorist)
+or dehumanized qualities (e.g., pig) & ``Trump is a racist pervert'' \\
+negatively qualifying & Associating the target with negative personal
+human attributes, e.g., jackass, stupid, asshole & ``she is a f**king
+idiot'' \\
+In/out group & Excluding from or setting conditions for inclusion in the
+speaker's conception of humankind & ``Unless you speak english then you
+should NOT be let into the USA'' \\
+\multicolumn{3}{@{}>{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{1.0000} + 4\tabcolsep}@{}}{%
+Moralization} \\
+dragging others down & Asserting that members of a category have the
+same kind or level of morally condemnable issues as another established
+category & ``Although women are bad, men are also bad'' \\
+other-exaggeration & Claiming that members of a category have been
+privileged, violating the moral value of fairness & ``If it is women,
+the police won't even say a word'' \\
+Blame & Blaming others as perpetrators of morally condemnable problems &
+``Men caused this problem'' \\
+Deservingness & Claiming that the target should be punished for
+breaching the moral rules claimed by the speaker & ``He got what he
+deserved'' \\
+Norm enforcement & Referring to or creating a norm for members of a
+category that is used to support the moral judgment made by the speaker
+& ``The Chinese female virtues make them follow black dicks'' \\
+Damage management & Framing a target as harmful and advocating their
+containment to protect others & ``keep her to yourself. Don't let her
+ruin the dating market'' \\
+Victimizing in-groups & Portraying the in-group as victims who suffer
+from others' violation of moral values. & ``we are the ones that are
+raped over to pay for their education'' \\
+\multicolumn{3}{@{}>{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{1.0000} + 4\tabcolsep}@{}}{%
+Authorization} \\
+Defining others & Claiming to know the truth about what others are like
+& ``Women are just like this -- it's a fact'' \\
+self-superiority & Claiming the right to judge others due to being
+better, purer, or more righteous than them & ``As a real man, I know how
+the world works.'' \\
+Proposing sanction & Proposing sanctions to the target & ``Kill them
+all'' \\
+Diminishing & Demeaning the target & ``why don't you read a few more
+books'' \\
+\end{longtable}
+
+\end{document}

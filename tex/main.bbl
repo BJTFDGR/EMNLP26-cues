@@ -1,0 +1,2344 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{cms/global//global/global/global}
+    \entry{allan_cambridge_2012}{book}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=ea168977064d8b763a8065dd726c87a7}{%
+           family={Allan},
+           familyi={A\bibinitperiod},
+           given={Keith},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1163f746c131c7a15ae7bc047a6aa678}{%
+           family={Jaszczolt},
+           familyi={J\bibinitperiod},
+           given={Kasia\bibnamedelima M.},
+           giveni={K\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Cambridge, UNITED KINGDOM}%
+      }
+      \list{publisher}{1}{%
+        {Cambridge University Press}%
+      }
+      \strng{namehash}{085f3343104fce13d217e45a5881e030}
+      \strng{fullhash}{085f3343104fce13d217e45a5881e030}
+      \strng{fullhashraw}{085f3343104fce13d217e45a5881e030}
+      \strng{bibnamehash}{085f3343104fce13d217e45a5881e030}
+      \strng{authorbibnamehash}{085f3343104fce13d217e45a5881e030}
+      \strng{authornamehash}{085f3343104fce13d217e45a5881e030}
+      \strng{authorfullhash}{085f3343104fce13d217e45a5881e030}
+      \strng{authorfullhashraw}{085f3343104fce13d217e45a5881e030}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{isbn}{978-1-139-21691-3}
+      \field{title}{The {Cambridge} {Handbook} of {Pragmatics}}
+      \field{urlday}{1}
+      \field{urlmonth}{7}
+      \field{urlyear}{2021}
+      \field{year}{2012}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb ProQuest Ebook Snapshot:C\:\\Users\\xchen\\Zotero\\storage\\Z8ZLJM72\\reader.html:text/html
+      \endverb
+      \verb{urlraw}
+      \verb http://ebookcentral.proquest.com/lib/uclan-ebooks/detail.action?docID=833370
+      \endverb
+      \verb{url}
+      \verb http://ebookcentral.proquest.com/lib/uclan-ebooks/detail.action?docID=833370
+      \endverb
+      \keyw{Pragmatics.,General semantics.}
+    \endentry
+    \entry{antypas_robust_2023}{inproceedings}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=ce1a8f6a23809f920351458a0f4b5d0c}{%
+           family={Antypas},
+           familyi={A\bibinitperiod},
+           given={Dimosthenis},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5a2c6234f337c9ad9aa4745a4bfbb3ee}{%
+           family={Camacho-Collados},
+           familyi={C\bibinithyphendelim C\bibinitperiod},
+           given={Jose},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \name{editor}{5}{}{%
+        {{hash=4eb2379da9cb9faadca4d7837edac384}{%
+           family={Chung},
+           familyi={C\bibinitperiod},
+           given={Yi-Ling},
+           giveni={Y\bibinithyphendelim L\bibinitperiod}}}%
+        {{hash=ac25e0d7adb3ef6ecaa7e0e8e689f480}{%
+           family={Röttger},
+           familyi={R\bibinitperiod},
+           given={Paul},
+           giveni={P\bibinitperiod}}}%
+        {{hash=40d7d88b7cdb334bdbfde2359140be4a}{%
+           family={Nozza},
+           familyi={N\bibinitperiod},
+           given={Debora},
+           giveni={D\bibinitperiod}}}%
+        {{hash=2901f434f17b356413e084b3e3e2fde0}{%
+           family={Talat},
+           familyi={T\bibinitperiod},
+           given={Zeerak},
+           giveni={Z\bibinitperiod}}}%
+        {{hash=300c572f6373da661d6d85ab7efe6a04}{%
+           family={Mostafazadeh\bibnamedelima Davani},
+           familyi={M\bibinitperiod\bibinitdelim D\bibinitperiod},
+           given={Aida},
+           giveni={A\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Toronto, Canada}%
+      }
+      \list{publisher}{1}{%
+        {Association for Computational Linguistics}%
+      }
+      \strng{namehash}{fade6d7a8646e763c39cdd96a0fc1717}
+      \strng{fullhash}{fade6d7a8646e763c39cdd96a0fc1717}
+      \strng{fullhashraw}{fade6d7a8646e763c39cdd96a0fc1717}
+      \strng{bibnamehash}{fade6d7a8646e763c39cdd96a0fc1717}
+      \strng{authorbibnamehash}{fade6d7a8646e763c39cdd96a0fc1717}
+      \strng{authornamehash}{fade6d7a8646e763c39cdd96a0fc1717}
+      \strng{authorfullhash}{fade6d7a8646e763c39cdd96a0fc1717}
+      \strng{authorfullhashraw}{fade6d7a8646e763c39cdd96a0fc1717}
+      \strng{editorbibnamehash}{30775253e550f926358b668e0fc57873}
+      \strng{editornamehash}{931175daad773e0097366198e18ac5da}
+      \strng{editorfullhash}{30775253e550f926358b668e0fc57873}
+      \strng{editorfullhashraw}{30775253e550f926358b668e0fc57873}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{abstract}{The automatic detection of hate speech online is an active research area in NLP. Most of the studies to date are based on social media datasets that contribute to the creation of hate speech detection models trained on them. However, data creation processes contain their own biases, and models inherently learn from these dataset-specific biases. In this paper, we perform a large-scale cross-dataset comparison where we fine-tune language models on different hate speech detection datasets. This analysis shows how some datasets are more generalizable than others when used as training data. Crucially, our experiments show how combining hate speech detection datasets can contribute to the development of robust hate speech detection models. This robustness holds even when controlling by data size and compared with the best individual datasets.}
+      \field{booktitle}{The 7th {Workshop} on {Online} {Abuse} and {Harms} ({WOAH})}
+      \field{month}{7}
+      \field{shorttitle}{Robust {Hate} {Speech} {Detection} in {Social} {Media}}
+      \field{title}{Robust {Hate} {Speech} {Detection} in {Social} {Media}: {A} {Cross}-{Dataset} {Empirical} {Evaluation}}
+      \field{urlday}{4}
+      \field{urlmonth}{4}
+      \field{urlyear}{2026}
+      \field{year}{2023}
+      \field{urldateera}{ce}
+      \field{pages}{231\bibrangedash 242}
+      \range{pages}{12}
+      \verb{doi}
+      \verb 10.18653/v1/2023.woah-1.25
+      \endverb
+      \verb{file}
+      \verb Full Text PDF:C\:\\Users\\xchen\\Zotero\\storage\\KSUVWI7C\\Antypas and Camacho-Collados - 2023 - Robust Hate Speech Detection in Social Media A Cross-Dataset Empirical Evaluation.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://aclanthology.org/2023.woah-1.25/
+      \endverb
+      \verb{url}
+      \verb https://aclanthology.org/2023.woah-1.25/
+      \endverb
+    \endentry
+    \entry{awad_computational_2022}{article}{}{}
+      \name{author}{20}{}{%
+        {{un=0,uniquepart=base,hash=e47584e0ee5c899ff4e2e5f393e61946}{%
+           family={Awad},
+           familyi={A\bibinitperiod},
+           given={Edmond},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4b0154cb8b5b725981beaf65e6b924c7}{%
+           family={Levine},
+           familyi={L\bibinitperiod},
+           given={Sydney},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5a865138b62e7d97b40be15201807091}{%
+           family={Anderson},
+           familyi={A\bibinitperiod},
+           given={Michael},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a3f0d64cf880521271e532926657ecad}{%
+           family={Anderson},
+           familyi={A\bibinitperiod},
+           given={Susan\bibnamedelima Leigh},
+           giveni={S\bibinitperiod\bibinitdelim L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=81da09aaa261f0e4e292e8d16cb4c006}{%
+           family={Conitzer},
+           familyi={C\bibinitperiod},
+           given={Vincent},
+           giveni={V\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=24a055307292b93d9b891ac9b9ac54dd}{%
+           family={Crockett},
+           familyi={C\bibinitperiod},
+           given={M.\bibnamedelimi J.},
+           giveni={M\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=38373e68870a892c939fab0384ceeebd}{%
+           family={Everett},
+           familyi={E\bibinitperiod},
+           given={Jim\bibnamedelimb A.\bibnamedelimi C.},
+           giveni={J\bibinitperiod\bibinitdelim A\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c2bc38e5297f5661e8484ca36bc12e2c}{%
+           family={Evgeniou},
+           familyi={E\bibinitperiod},
+           given={Theodoros},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3e063b0367cfac265e28330a57ad2739}{%
+           family={Gopnik},
+           familyi={G\bibinitperiod},
+           given={Alison},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=07adaabf102bcc0af987795ad1419a4a}{%
+           family={Jamison},
+           familyi={J\bibinitperiod},
+           given={Julian\bibnamedelima C.},
+           giveni={J\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=430714be6132157219fbe615fe51e214}{%
+           family={Kim},
+           familyi={K\bibinitperiod},
+           given={Tae\bibnamedelima Wan},
+           giveni={T\bibinitperiod\bibinitdelim W\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=02691e08e93042b448a5947eea10abac}{%
+           family={Liao},
+           familyi={L\bibinitperiod},
+           given={S.\bibnamedelimi Matthew},
+           giveni={S\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4d0fdca896cc0b91f4f52fc7f861101b}{%
+           family={Meyer},
+           familyi={M\bibinitperiod},
+           given={Michelle\bibnamedelima N.},
+           giveni={M\bibinitperiod\bibinitdelim N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9d7f55116548ffc01de6f8b5da327c46}{%
+           family={Mikhail},
+           familyi={M\bibinitperiod},
+           given={John},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5094a8b3589ac8ce15c74095cefecb2e}{%
+           family={Opoku-Agyemang},
+           familyi={O\bibinithyphendelim A\bibinitperiod},
+           given={Kweku},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1a5cc5f13ef25ea2e222048acdb882c7}{%
+           family={Borg},
+           familyi={B\bibinitperiod},
+           given={Jana\bibnamedelima Schaich},
+           giveni={J\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=2e3d68c06f448c1a9a0eaa0a037f5d45}{%
+           family={Schroeder},
+           familyi={S\bibinitperiod},
+           given={Juliana},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e72c107bb16e9df1c35922aeac4ddfbf}{%
+           family={Sinnott-Armstrong},
+           familyi={S\bibinithyphendelim A\bibinitperiod},
+           given={Walter},
+           giveni={W\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=328f02a4dc9d0616e1e1ba234231e879}{%
+           family={Slavkovik},
+           familyi={S\bibinitperiod},
+           given={Marija},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=af33aa9ba17207d8f1982fb38fe896da}{%
+           family={Tenenbaum},
+           familyi={T\bibinitperiod},
+           given={Josh\bibnamedelima B.},
+           giveni={J\bibinitperiod\bibinitdelim B\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {English}%
+      }
+      \strng{namehash}{f3dee693c4ce253414e3be86cca7535b}
+      \strng{fullhash}{76b98315c03e64a26f33b744a2813bdf}
+      \strng{fullhashraw}{76b98315c03e64a26f33b744a2813bdf}
+      \strng{bibnamehash}{9718b93ca598f237199d80a872a413de}
+      \strng{authorbibnamehash}{9718b93ca598f237199d80a872a413de}
+      \strng{authornamehash}{f3dee693c4ce253414e3be86cca7535b}
+      \strng{authorfullhash}{76b98315c03e64a26f33b744a2813bdf}
+      \strng{authorfullhashraw}{76b98315c03e64a26f33b744a2813bdf}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{issn}{1364-6613, 1879-307X}
+      \field{journaltitle}{Trends in Cognitive Sciences}
+      \field{month}{5}
+      \field{note}{Publisher: Elsevier}
+      \field{number}{5}
+      \field{title}{Computational ethics}
+      \field{urlday}{31}
+      \field{urlmonth}{3}
+      \field{urlyear}{2026}
+      \field{volume}{26}
+      \field{year}{2022}
+      \field{urldateera}{ce}
+      \field{pages}{388\bibrangedash 405}
+      \range{pages}{18}
+      \verb{doi}
+      \verb 10.1016/j.tics.2022.02.009
+      \endverb
+      \verb{file}
+      \verb Full Text PDF:C\:\\Users\\xchen\\Zotero\\storage\\BKEN8EYG\\Awad et al. - 2022 - Computational ethics.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://www.cell.com/trends/cognitive-sciences/abstract/S1364-6613(22)00045-6
+      \endverb
+      \verb{url}
+      \verb https://www.cell.com/trends/cognitive-sciences/abstract/S1364-6613(22)00045-6
+      \endverb
+      \keyw{ethics,moral psychology,AI ethics,computation,machine ethics,moral cognition}
+    \endentry
+    \entry{borg_what_2024}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=1a5cc5f13ef25ea2e222048acdb882c7}{%
+           family={Borg},
+           familyi={B\bibinitperiod},
+           given={Jana\bibnamedelima Schaich},
+           giveni={J\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3e0592b5e0ff3183ecdf4806fb71ea43}{%
+           family={Read},
+           familyi={R\bibinitperiod},
+           given={Hannah},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \strng{namehash}{2eba7bf7e4cc7cb9d862439d99d276ee}
+      \strng{fullhash}{2eba7bf7e4cc7cb9d862439d99d276ee}
+      \strng{fullhashraw}{2eba7bf7e4cc7cb9d862439d99d276ee}
+      \strng{bibnamehash}{2eba7bf7e4cc7cb9d862439d99d276ee}
+      \strng{authorbibnamehash}{2eba7bf7e4cc7cb9d862439d99d276ee}
+      \strng{authornamehash}{2eba7bf7e4cc7cb9d862439d99d276ee}
+      \strng{authorfullhash}{2eba7bf7e4cc7cb9d862439d99d276ee}
+      \strng{authorfullhashraw}{2eba7bf7e4cc7cb9d862439d99d276ee}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{abstract}{Interest is growing in artificial empathy, but so is confusion about what artificial empathy is or needs to be. This confusion makes it challenging to navigate the technical and ethical issues that accompany empathic AI development. Here, we outline a framework for thinking about empathic AI based on the premise that different constellations of capabilities associated with empathy are important for different empathic AI applications. We describe distinctions of capabilities that we argue belong under the empathy umbrella, and show how three medical empathic AI use cases require different sets of these capabilities. We conclude by discussing why appreciation of the diverse capabilities under the empathy umbrella is important for both AI creators and users.}
+      \field{issn}{3065-8365}
+      \field{journaltitle}{Proceedings of the AAAI/ACM Conference on AI, Ethics, and Society}
+      \field{month}{10}
+      \field{number}{1}
+      \field{shorttitle}{What {Is} {Required} for {Empathic} {AI}?}
+      \field{title}{What {Is} {Required} for {Empathic} {AI}? {It} {Depends}, and {Why} {That} {Matters} for {AI} {Developers} and {Users}}
+      \field{urlday}{31}
+      \field{urlmonth}{3}
+      \field{urlyear}{2026}
+      \field{volume}{7}
+      \field{year}{2024}
+      \field{urldateera}{ce}
+      \field{pages}{1306\bibrangedash 1318}
+      \range{pages}{13}
+      \verb{doi}
+      \verb 10.1609/aies.v7i1.31725
+      \endverb
+      \verb{file}
+      \verb Full Text PDF:C\:\\Users\\xchen\\Zotero\\storage\\UYIMC4WY\\Borg and Read - 2024 - What Is Required for Empathic AI It Depends, and Why That Matters for AI Developers and Users.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://ojs.aaai.org/index.php/AIES/article/view/31725
+      \endverb
+      \verb{url}
+      \verb https://ojs.aaai.org/index.php/AIES/article/view/31725
+      \endverb
+    \endentry
+    \entry{chen_enhancing_2026}{misc}{}{}
+      \name{author}{8}{}{%
+        {{un=0,uniquepart=base,hash=6098a74a59ba405ef40e766ebb54a748}{%
+           family={Chen},
+           familyi={C\bibinitperiod},
+           given={Bocheng},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c6649d02b24225ca4c9012cee6c790de}{%
+           family={Chen},
+           familyi={C\bibinitperiod},
+           given={Xi},
+           giveni={X\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=147e7e4488cc82bc17f58bac81b13e96}{%
+           family={Zi},
+           familyi={Z\bibinitperiod},
+           given={Han},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b556d3e06ee35c6894da7ea8fa54aa10}{%
+           family={Mao},
+           familyi={M\bibinitperiod},
+           given={Haitao},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=78bea3db45615046bb6192ee5013067f}{%
+           family={Qi},
+           familyi={Q\bibinitperiod},
+           given={Zimo},
+           giveni={Z\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1a32c43f0d3544397df0b4e161a8905e}{%
+           family={Zhang},
+           familyi={Z\bibinitperiod},
+           given={Xitong},
+           giveni={X\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9f0248bd41e3af97d75b5c172049c36f}{%
+           family={Johnson},
+           familyi={J\bibinitperiod},
+           given={Kristen},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0482f93f9d39adb5d36fa45912101900}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Guangliang},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {arXiv}%
+      }
+      \strng{namehash}{1a6e7299b8f5c2f4e8ddf266b0f1ca59}
+      \strng{fullhash}{15c4047de6c1bf7183ee12daf7873821}
+      \strng{fullhashraw}{15c4047de6c1bf7183ee12daf7873821}
+      \strng{bibnamehash}{15c4047de6c1bf7183ee12daf7873821}
+      \strng{authorbibnamehash}{15c4047de6c1bf7183ee12daf7873821}
+      \strng{authornamehash}{1a6e7299b8f5c2f4e8ddf266b0f1ca59}
+      \strng{authorfullhash}{15c4047de6c1bf7183ee12daf7873821}
+      \strng{authorfullhashraw}{15c4047de6c1bf7183ee12daf7873821}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Identifying specific moral errors in an input and generating appropriate corrections require moral sensitivity in large language models (LLMs), which is fundamental for developing their moral performance, yet a challenging task. This study leverages a pragmatic inference-based approach to enhance both the moral diagnosis and corrections of models. Crucially, our method generalizes across a diverse set of different tasks, including moral reasoning, toxic language detection, social bias detection, and jailbreaks, despite substantial differences in their semantic formulations. To enable such generalization, the study also introduces a unifying variable, pragmatic inference load, which captures the degree of pragmatic reasoning required across tasks. Experimental results show that our approach enables LLMs to produce high-quality diagnostic outputs of moral errors, make effective corrections, and consistently outperform a range of baseline methods. Further analyses reveal that these improvements do not arise from heuristic-based response patterns, but from learned inferential processes, highlighting the effectiveness of our approach.}
+      \field{month}{3}
+      \field{note}{arXiv:2601.03079 [cs]}
+      \field{title}{Enhancing {Moral} {Diagnosis} and {Correction} in {Large} {Language} {Models}}
+      \field{urlday}{31}
+      \field{urlmonth}{3}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{urldateera}{ce}
+      \verb{doi}
+      \verb 10.48550/arXiv.2601.03079
+      \endverb
+      \verb{file}
+      \verb Preprint PDF:C\:\\Users\\xchen\\Zotero\\storage\\3PK9YTNQ\\Chen et al. - 2026 - Enhancing Moral Diagnosis and Correction in Large Language Models.pdf:application/pdf;Snapshot:C\:\\Users\\xchen\\Zotero\\storage\\E8N3YTRQ\\2601.html:text/html
+      \endverb
+      \verb{urlraw}
+      \verb http://arxiv.org/abs/2601.03079
+      \endverb
+      \verb{url}
+      \verb http://arxiv.org/abs/2601.03079
+      \endverb
+      \keyw{Computer Science - Computation and Language}
+    \endentry
+    \entry{chen_pragmatic_2025}{inproceedings}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=c6649d02b24225ca4c9012cee6c790de}{%
+           family={Chen},
+           familyi={C\bibinitperiod},
+           given={Xi},
+           giveni={X\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=557b5bf05ca404c8f58d52b022bcc787}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={Shuo},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \name{editor}{4}{}{%
+        {{hash=a870e7c2218dedf8fa395067da42b08f}{%
+           family={Christodoulopoulos},
+           familyi={C\bibinitperiod},
+           given={Christos},
+           giveni={C\bibinitperiod}}}%
+        {{hash=12ef4925945d218592da34e0e46c4eb4}{%
+           family={Chakraborty},
+           familyi={C\bibinitperiod},
+           given={Tanmoy},
+           giveni={T\bibinitperiod}}}%
+        {{hash=90630365a12b98e0c6e6ae9e11f9927b}{%
+           family={Rose},
+           familyi={R\bibinitperiod},
+           given={Carolyn},
+           giveni={C\bibinitperiod}}}%
+        {{hash=ffb2927628843580b437b649623420ac}{%
+           family={Peng},
+           familyi={P\bibinitperiod},
+           given={Violet},
+           giveni={V\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Suzhou, China}%
+      }
+      \list{publisher}{1}{%
+        {Association for Computational Linguistics}%
+      }
+      \strng{namehash}{63db00060f138c6a09c32d1e2115fe23}
+      \strng{fullhash}{63db00060f138c6a09c32d1e2115fe23}
+      \strng{fullhashraw}{63db00060f138c6a09c32d1e2115fe23}
+      \strng{bibnamehash}{63db00060f138c6a09c32d1e2115fe23}
+      \strng{authorbibnamehash}{63db00060f138c6a09c32d1e2115fe23}
+      \strng{authornamehash}{63db00060f138c6a09c32d1e2115fe23}
+      \strng{authorfullhash}{63db00060f138c6a09c32d1e2115fe23}
+      \strng{authorfullhashraw}{63db00060f138c6a09c32d1e2115fe23}
+      \strng{editorbibnamehash}{272fa3789a8dc88d7f1dbc00f047ce47}
+      \strng{editornamehash}{7161839d6d65e78b31a4135336c8ebdb}
+      \strng{editorfullhash}{272fa3789a8dc88d7f1dbc00f047ce47}
+      \strng{editorfullhashraw}{272fa3789a8dc88d7f1dbc00f047ce47}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{The rapid development of large language models (LLMs) gives rise to ethical concerns about their performance, while opening new avenues for developing toxic language detection techniques. However, LLMs' unethical output and their capability of detecting toxicity have primarily been tested on language data that do not demand complex meaning inference, such as the biased associations of `he' with programmer and `she' with household. Nowadays toxic language adopts a much more creative range of implicit forms, thanks to advanced censorship. In this study, we collect authentic toxic interactions that evade online censorship and that are verified by human annotators as inference-intensive. To evaluate and improve LLMs' reasoning of the authentic implicit toxic language, we propose a new prompting method, Pragmatic Inference Chain (PIC), drawn on interdisciplinary findings from cognitive science and linguistics. The PIC prompting significantly improves the success rate of GPT-4o, Llama-3.1-70B-Instruct, DeepSeek-v2.5, and DeepSeek-v3 in identifying implicit toxic language, compared to five baseline prompts, such as CoT and rule-based baselines. In addition, it also facilitates the models to produce more explicit and coherent reasoning processes, hence can potentially be generalized to other inference-intensive tasks, e.g., understanding humour and metaphors.}
+      \field{booktitle}{Proceedings of the 2025 {Conference} on {Empirical} {Methods} in {Natural} {Language} {Processing}}
+      \field{isbn}{979-8-89176-332-6}
+      \field{month}{11}
+      \field{title}{Pragmatic {Inference} {Chain} ({PIC}) {Improving} {LLMs}' {Reasoning} of {Authentic} {Implicit} {Toxic} {Language}}
+      \field{urlday}{18}
+      \field{urlmonth}{12}
+      \field{urlyear}{2025}
+      \field{year}{2025}
+      \field{urldateera}{ce}
+      \field{pages}{5837\bibrangedash 5852}
+      \range{pages}{16}
+      \verb{doi}
+      \verb 10.18653/v1/2025.emnlp-main.296
+      \endverb
+      \verb{file}
+      \verb Full Text PDF:C\:\\Users\\xchen\\Zotero\\storage\\4HUXDVDJ\\Chen and Wang - 2025 - Pragmatic Inference Chain (PIC) Improving LLMs' Reasoning of Authentic Implicit Toxic Language.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://aclanthology.org/2025.emnlp-main.296/
+      \endverb
+      \verb{url}
+      \verb https://aclanthology.org/2025.emnlp-main.296/
+      \endverb
+    \endentry
+    \entry{noauthor_data_nodate}{misc}{}{}
+      \list{language}{1}{%
+        {en}%
+      }
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{url}
+      \field{labeltitlesource}{title}
+      \field{abstract}{The global data annotation tools market size was estimated at USD 1,029.6 million in 2023 and is projected to reach USD 5,331.0 million by 2030, growing at a CAGR of 26.3\% from 2024 to 2030.}
+      \field{title}{Data {Annotation} {Tools} {Market} {Size} \& {Outlook}, 2030}
+      \field{urlday}{4}
+      \field{urlmonth}{4}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb Snapshot:C\:\\Users\\xchen\\Zotero\\storage\\5YGHN2PE\\global.html:text/html
+      \endverb
+      \verb{urlraw}
+      \verb https://www.grandviewresearch.com/industry-analysis/data-annotation-tools-market
+      \endverb
+      \verb{url}
+      \verb https://www.grandviewresearch.com/industry-analysis/data-annotation-tools-market
+      \endverb
+    \endentry
+    \entry{elder_pragmatic_2024}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=d5de8266b2be5c21264c20678a3e75f4}{%
+           family={Elder},
+           familyi={E\bibinitperiod},
+           given={Chi-Hé},
+           giveni={C\bibinithyphendelim H\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \list{publisher}{1}{%
+        {Cambridge University Press}%
+      }
+      \strng{namehash}{d5de8266b2be5c21264c20678a3e75f4}
+      \strng{fullhash}{d5de8266b2be5c21264c20678a3e75f4}
+      \strng{fullhashraw}{d5de8266b2be5c21264c20678a3e75f4}
+      \strng{bibnamehash}{d5de8266b2be5c21264c20678a3e75f4}
+      \strng{authorbibnamehash}{d5de8266b2be5c21264c20678a3e75f4}
+      \strng{authornamehash}{d5de8266b2be5c21264c20678a3e75f4}
+      \strng{authorfullhash}{d5de8266b2be5c21264c20678a3e75f4}
+      \strng{authorfullhashraw}{d5de8266b2be5c21264c20678a3e75f4}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{abstract}{The concept of inference is foundational to the study of pragmatics; however, the way it is theoretically conceptualised and methodologically operationalised is far from uniform. This Element investigates the role that inference plays in pragmatic models of communication, bringing together a range of scholarship that characterises inference in different ways for different purposes. It addresses the nature of 'faulty inferences', promoting the study of misunderstandings as crucial for understanding inferential processes, and looking at sociopragmatic issues such as the role of commitment, accountability and deniability of inferences in interpersonal communication. This Element highlights that the question of where the locus of meaning lies is not only relevant to pragmatic theory but is also of paramount importance for understanding and managing real-life interpersonal communication conflict.}
+      \field{isbn}{978-1-009-04101-0}
+      \field{month}{3}
+      \field{note}{Google-Books-ID: okn8EAAAQBAJ}
+      \field{shorttitle}{Pragmatic {Inference}}
+      \field{title}{Pragmatic {Inference}: {Misunderstandings}, {Accountability}, {Deniability}}
+      \field{year}{2024}
+      \keyw{Language Arts \& Disciplines / Linguistics / Semantics}
+    \endentry
+    \entry{floyd_three_2025}{article}{}{}
+      \name{author}{6}{}{%
+        {{un=0,uniquepart=base,hash=e3afcb749d81f4a99123214c201f3bc6}{%
+           family={Floyd},
+           familyi={F\bibinitperiod},
+           given={Sammy},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d720e954096b889aedc13325c216ffd2}{%
+           family={Jouravlev},
+           familyi={J\bibinitperiod},
+           given={Olessia},
+           giveni={O\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=975dda3a8881aaab1caaa56a57eac9aa}{%
+           family={Poliak},
+           familyi={P\bibinitperiod},
+           given={Moshe},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=501af6c2b88806d22947a852262f90ca}{%
+           family={Mineroff},
+           familyi={M\bibinitperiod},
+           given={Zachary},
+           giveni={Z\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3c57f47b3edcb1c5c84a1c4df011ea3f}{%
+           family={Gibson},
+           familyi={G\bibinitperiod},
+           given={Edward},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=2883dcbe4a01bec0eb4f678cf7a6098a}{%
+           family={Fedorenko},
+           familyi={F\bibinitperiod},
+           given={Evelina},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{4c5379f2e57f7a2f20f6daa5a6d19a56}
+      \strng{fullhash}{79fe41218639ec5977fe9f9a20124de5}
+      \strng{fullhashraw}{79fe41218639ec5977fe9f9a20124de5}
+      \strng{bibnamehash}{79fe41218639ec5977fe9f9a20124de5}
+      \strng{authorbibnamehash}{79fe41218639ec5977fe9f9a20124de5}
+      \strng{authornamehash}{4c5379f2e57f7a2f20f6daa5a6d19a56}
+      \strng{authorfullhash}{79fe41218639ec5977fe9f9a20124de5}
+      \strng{authorfullhashraw}{79fe41218639ec5977fe9f9a20124de5}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{abstract}{Successful communication requires frequent inferences. Such inferences span a multitude of phenomena: from understanding metaphors, to detecting irony and getting jokes, to interpreting intonation patterns. Do all these inferences draw on a single underlying cognitive ability, or does our capacity for nonliteral language comprehension fractionate into dissociable components? Using an approach that has successfully uncovered structure in other domains of cognition, we examined covariation in behavioral performance on diverse nonliteral comprehension tasks across two large samples to search for shared and distinct components of pragmatic language use. In Experiment 1, n = 376 participants each completed an 8 h battery of 20 critical tasks. Controlling for general cognitive ability, an exploratory factor analysis revealed three clusters, which can be post hoc interpreted as corresponding to i) understanding social conventions (critical for phenomena such as indirect requests, conversational implicatures, and irony), ii) interpreting contrastive and emotional intonation patterns, and iii) making causal inferences based on world knowledge. This structure largely replicated in a new sample of n = 400 participants (Experiment 2, preregistered) and was robust to analytic choices. This research uncovers structure in the human communication toolkit and can inform our understanding of pragmatic difficulties in individuals with brain disorders. The hypotheses put forward here about the underlying cognitive abilities can now be evaluated in new behavioral studies, as well as using brain imaging and computational modeling, to continue deciphering the ontology of the component pieces of linguistic and nonverbal communication.}
+      \field{journaltitle}{Proceedings of the National Academy of Sciences}
+      \field{month}{12}
+      \field{note}{Publisher: Proceedings of the National Academy of Sciences}
+      \field{number}{50}
+      \field{shorttitle}{Three distinct components of pragmatic language use}
+      \field{title}{Three distinct components of pragmatic language use: {Social} conventions, intonation, and world knowledge–based causal reasoning}
+      \field{urlday}{4}
+      \field{urlmonth}{4}
+      \field{urlyear}{2026}
+      \field{volume}{122}
+      \field{year}{2025}
+      \field{urldateera}{ce}
+      \field{pages}{e2424400122}
+      \range{pages}{-1}
+      \verb{doi}
+      \verb 10.1073/pnas.2424400122
+      \endverb
+      \verb{urlraw}
+      \verb https://www.pnas.org/doi/abs/10.1073/pnas.2424400122
+      \endverb
+      \verb{url}
+      \verb https://www.pnas.org/doi/abs/10.1073/pnas.2424400122
+      \endverb
+    \endentry
+    \entry{frank_predicting_2012}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=34397283b94e67a1618493e4c967cb29}{%
+           family={Frank},
+           familyi={F\bibinitperiod},
+           given={Michael\bibnamedelima C.},
+           giveni={M\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=17c6b9edbad988db7d426fba005cecff}{%
+           family={Goodman},
+           familyi={G\bibinitperiod},
+           given={Noah\bibnamedelima D.},
+           giveni={N\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {EN}%
+      }
+      \strng{namehash}{8ef07402739695b457d4978bea20355e}
+      \strng{fullhash}{8ef07402739695b457d4978bea20355e}
+      \strng{fullhashraw}{8ef07402739695b457d4978bea20355e}
+      \strng{bibnamehash}{8ef07402739695b457d4978bea20355e}
+      \strng{authorbibnamehash}{8ef07402739695b457d4978bea20355e}
+      \strng{authornamehash}{8ef07402739695b457d4978bea20355e}
+      \strng{authorfullhash}{8ef07402739695b457d4978bea20355e}
+      \strng{authorfullhashraw}{8ef07402739695b457d4978bea20355e}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{abstract}{A Bayesian inference model predicts how listeners decode communications.}
+      \field{journaltitle}{Science}
+      \field{month}{5}
+      \field{note}{Publisher: American Association for the Advancement of Science}
+      \field{title}{Predicting {Pragmatic} {Reasoning} in {Language} {Games}}
+      \field{urlday}{18}
+      \field{urlmonth}{7}
+      \field{urlyear}{2024}
+      \field{year}{2012}
+      \field{urldateera}{ce}
+      \verb{doi}
+      \verb 10.1126/science.1218633
+      \endverb
+      \verb{file}
+      \verb Snapshot:C\:\\Users\\xchen\\Zotero\\storage\\IPZ3TCCS\\science.html:text/html
+      \endverb
+      \verb{urlraw}
+      \verb https://www.science.org/doi/10.1126/science.1218633
+      \endverb
+      \verb{url}
+      \verb https://www.science.org/doi/10.1126/science.1218633
+      \endverb
+    \endentry
+    \entry{grice_logic_1975}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=6901b87606f754ab73a1dfda8bfd8bf9}{%
+           family={Grice},
+           familyi={G\bibinitperiod},
+           given={H.\bibnamedelimi P.},
+           giveni={H\bibinitperiod\bibinitdelim P\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \list{publisher}{1}{%
+        {Brill}%
+      }
+      \strng{namehash}{6901b87606f754ab73a1dfda8bfd8bf9}
+      \strng{fullhash}{6901b87606f754ab73a1dfda8bfd8bf9}
+      \strng{fullhashraw}{6901b87606f754ab73a1dfda8bfd8bf9}
+      \strng{bibnamehash}{6901b87606f754ab73a1dfda8bfd8bf9}
+      \strng{authorbibnamehash}{6901b87606f754ab73a1dfda8bfd8bf9}
+      \strng{authornamehash}{6901b87606f754ab73a1dfda8bfd8bf9}
+      \strng{authorfullhash}{6901b87606f754ab73a1dfda8bfd8bf9}
+      \strng{authorfullhashraw}{6901b87606f754ab73a1dfda8bfd8bf9}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{isbn}{978-90-04-36881-1}
+      \field{month}{12}
+      \field{note}{Pages: 41-58 Section: Speech Acts}
+      \field{title}{Logic and {Conversation}}
+      \field{urlday}{24}
+      \field{urlmonth}{6}
+      \field{urlyear}{2022}
+      \field{year}{1975}
+      \field{urldateera}{ce}
+      \verb{doi}
+      \verb 10.1163/9789004368811_003
+      \endverb
+      \verb{urlraw}
+      \verb https://brill.com/view/book/edcoll/9789004368811/BP000003.xml
+      \endverb
+      \verb{url}
+      \verb https://brill.com/view/book/edcoll/9789004368811/BP000003.xml
+      \endverb
+      \keyw{Semantics,Languages and Linguistics,Morphology \& Syntax}
+    \endentry
+    \entry{gulyamov_prompt_2026}{article}{}{}
+      \name{author}{7}{}{%
+        {{un=0,uniquepart=base,hash=0ae82a7ecb7fb4d1c6e7e6d5d0543616}{%
+           family={Gulyamov},
+           familyi={G\bibinitperiod},
+           given={Saidakhror},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=725e1b6f97f08c3678546db44d232953}{%
+           family={Gulyamov},
+           familyi={G\bibinitperiod},
+           given={Said},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d65ac866cdd79ea162703dafc999cab8}{%
+           family={Rodionov},
+           familyi={R\bibinitperiod},
+           given={Andrey},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=937d39f44b6cba72c9369aac3f1846f0}{%
+           family={Khursanov},
+           familyi={K\bibinitperiod},
+           given={Rustam},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f17b1922bf3d0f811b9a5b8562cc31a6}{%
+           family={Mekhmonov},
+           familyi={M\bibinitperiod},
+           given={Kambariddin},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a5d5556fb02b86268bccad98a7ca8db1}{%
+           family={Babaev},
+           familyi={B\bibinitperiod},
+           given={Djakhongir},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=03c2177a57e19156036068b79136c676}{%
+           family={Rakhimjonov},
+           familyi={R\bibinitperiod},
+           given={Akmaljon},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \strng{namehash}{6ffba96e3ce33f2499b0636747279578}
+      \strng{fullhash}{80dc2aab451171e73a43d5843e1fdbae}
+      \strng{fullhashraw}{80dc2aab451171e73a43d5843e1fdbae}
+      \strng{bibnamehash}{80dc2aab451171e73a43d5843e1fdbae}
+      \strng{authorbibnamehash}{80dc2aab451171e73a43d5843e1fdbae}
+      \strng{authornamehash}{6ffba96e3ce33f2499b0636747279578}
+      \strng{authorfullhash}{80dc2aab451171e73a43d5843e1fdbae}
+      \strng{authorfullhashraw}{80dc2aab451171e73a43d5843e1fdbae}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{abstract}{Large language models (LLMs) have rapidly transformed artificial intelligence applications across industries, yet their integration into production systems has unveiled critical security vulnerabilities, chief among them prompt injection attacks. This comprehensive review synthesizes research from 2023 to 2025, analyzing 45 key sources, industry security reports, and documented real-world exploits. We examine the taxonomy of prompt injection techniques, including direct jailbreaking and indirect injection through external content. The rise of AI agent systems and the Model Context Protocol (MCP) has dramatically expanded attack surfaces, introducing vulnerabilities such as tool poisoning and credential theft. We document critical incidents including GitHub Copilot’s CVE-2025-53773 remote code execution vulnerability (CVSS 9.6) and ChatGPT’s Windows license key exposure. Research demonstrates that just five carefully crafted documents can manipulate AI responses 90\% of the time through Retrieval-Augmented Generation (RAG) poisoning. We propose PALADIN, a defense-in-depth framework implementing five protective layers. This review provides actionable mitigation strategies based on OWASP Top 10 for LLM Applications 2025, identifies fundamental limitations including the stochastic nature problem and alignment paradox, and proposes research directions for architecturally secure AI systems. Our analysis reveals that prompt injection represents a fundamental architectural vulnerability requiring defense-in-depth approaches rather than singular solutions.}
+      \field{issn}{2078-2489}
+      \field{journaltitle}{Information}
+      \field{month}{1}
+      \field{note}{Publisher: Multidisciplinary Digital Publishing Institute}
+      \field{number}{1}
+      \field{shorttitle}{Prompt {Injection} {Attacks} in {Large} {Language} {Models} and {AI} {Agent} {Systems}}
+      \field{title}{Prompt {Injection} {Attacks} in {Large} {Language} {Models} and {AI} {Agent} {Systems}: {A} {Comprehensive} {Review} of {Vulnerabilities}, {Attack} {Vectors}, and {Defense} {Mechanisms}}
+      \field{urlday}{31}
+      \field{urlmonth}{3}
+      \field{urlyear}{2026}
+      \field{volume}{17}
+      \field{year}{2026}
+      \field{urldateera}{ce}
+      \field{pages}{54}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.3390/info17010054
+      \endverb
+      \verb{file}
+      \verb Full Text PDF:C\:\\Users\\xchen\\Zotero\\storage\\S794Y3NX\\Gulyamov et al. - 2026 - Prompt Injection Attacks in Large Language Models and AI Agent Systems A Comprehensive Review of Vu.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://www.mdpi.com/2078-2489/17/1/54
+      \endverb
+      \verb{url}
+      \verb https://www.mdpi.com/2078-2489/17/1/54
+      \endverb
+      \keyw{large language models,AI agents,AI security,prompt injection,retrieval-augmented generation}
+    \endentry
+    \entry{harris_pragmatics_1995}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=39ca461c792bbed04b1c52e29363168a}{%
+           family={Harris},
+           familyi={H\bibinitperiod},
+           given={Sandra},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{39ca461c792bbed04b1c52e29363168a}
+      \strng{fullhash}{39ca461c792bbed04b1c52e29363168a}
+      \strng{fullhashraw}{39ca461c792bbed04b1c52e29363168a}
+      \strng{bibnamehash}{39ca461c792bbed04b1c52e29363168a}
+      \strng{authorbibnamehash}{39ca461c792bbed04b1c52e29363168a}
+      \strng{authornamehash}{39ca461c792bbed04b1c52e29363168a}
+      \strng{authorfullhash}{39ca461c792bbed04b1c52e29363168a}
+      \strng{authorfullhashraw}{39ca461c792bbed04b1c52e29363168a}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{abstract}{This paper sets out to ascertain on the basis of actual language behaviour whether ‘universal pragmatics’, especially Grice's maxims and Habermas's validity claims, can provide a sustainable conceptual framework for understanding the relationship between pragmatics and power. On the basis of a data base of magistrate/defendant and police/suspect discourse, it examines the nature of strategic discourse in settings where participants have conflicting goals. Three specific propositions are put forward: (1) that the asymmetrical distribution of speech acts as a mode of strategic communication prevents validity claims being raised or challenged except by institutional representatives; (2) that ‘truth’ comes to be defined pragmatically as what is accepted explicitly as ‘shared knowledge’. Powerful institutional members move from the ‘given’ to the ‘new’, which is often ‘disputable’, by a variety of communicative strategies which the less powerful ‘clients’ find difficult to challenge; (3) that there is a need to re-define the widely used concept of communicative competence so that any challenge to authority or the right to speak is not merely labelled as ‘inappropriate’ and/or ‘incompetent’ language behaviour. The paper concludes with an assessment of the usefulness of the work of Grice and Habermas in relationship to strategic discourse and proposes a possible model for future work.}
+      \field{issn}{0378-2166}
+      \field{journaltitle}{Journal of Pragmatics}
+      \field{month}{2}
+      \field{number}{2}
+      \field{title}{Pragmatics and power}
+      \field{urlday}{4}
+      \field{urlmonth}{4}
+      \field{urlyear}{2026}
+      \field{volume}{23}
+      \field{year}{1995}
+      \field{urldateera}{ce}
+      \field{pages}{117\bibrangedash 135}
+      \range{pages}{19}
+      \verb{doi}
+      \verb 10.1016/0378-2166(94)00008-3
+      \endverb
+      \verb{file}
+      \verb ScienceDirect Snapshot:C\:\\Users\\xchen\\Zotero\\storage\\94YZQQKU\\0378216694000083.html:text/html
+      \endverb
+      \verb{urlraw}
+      \verb https://www.sciencedirect.com/science/article/pii/0378216694000083
+      \endverb
+      \verb{url}
+      \verb https://www.sciencedirect.com/science/article/pii/0378216694000083
+      \endverb
+    \endentry
+    \entry{jain_entity_2021}{inproceedings}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=f3811fed5d43994af2ec772c86c3f0ff}{%
+           family={Jain},
+           familyi={J\bibinitperiod},
+           given={Vaibhav},
+           giveni={V\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=33625dc55016b21ec67567fc863f5386}{%
+           family={Naghshnejad},
+           familyi={N\bibinitperiod},
+           given={Mina},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \name{editor}{6}{}{%
+        {{hash=f4824cba97513223c504aa4a606948ad}{%
+           family={Palmer},
+           familyi={P\bibinitperiod},
+           given={Alexis},
+           giveni={A\bibinitperiod}}}%
+        {{hash=989a024048b92d0c851aa77e90dfa766}{%
+           family={Schneider},
+           familyi={S\bibinitperiod},
+           given={Nathan},
+           giveni={N\bibinitperiod}}}%
+        {{hash=6c764a5e5416742214465472b4fc6729}{%
+           family={Schluter},
+           familyi={S\bibinitperiod},
+           given={Natalie},
+           giveni={N\bibinitperiod}}}%
+        {{hash=5b62522e0009e5d6d150f824d9d22755}{%
+           family={Emerson},
+           familyi={E\bibinitperiod},
+           given={Guy},
+           giveni={G\bibinitperiod}}}%
+        {{hash=b904bf2b776e31eeda30178096489a72}{%
+           family={Herbelot},
+           familyi={H\bibinitperiod},
+           given={Aurelie},
+           giveni={A\bibinitperiod}}}%
+        {{hash=7db206795c9c6671b7060b6153bcdab6}{%
+           family={Zhu},
+           familyi={Z\bibinitperiod},
+           given={Xiaodan},
+           giveni={X\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Online}%
+      }
+      \list{publisher}{1}{%
+        {Association for Computational Linguistics}%
+      }
+      \strng{namehash}{2ce6ef68318059383b8c60a9ec07e278}
+      \strng{fullhash}{2ce6ef68318059383b8c60a9ec07e278}
+      \strng{fullhashraw}{2ce6ef68318059383b8c60a9ec07e278}
+      \strng{bibnamehash}{2ce6ef68318059383b8c60a9ec07e278}
+      \strng{authorbibnamehash}{2ce6ef68318059383b8c60a9ec07e278}
+      \strng{authornamehash}{2ce6ef68318059383b8c60a9ec07e278}
+      \strng{authorfullhash}{2ce6ef68318059383b8c60a9ec07e278}
+      \strng{authorfullhashraw}{2ce6ef68318059383b8c60a9ec07e278}
+      \strng{editorbibnamehash}{7be182cbbb93b7585b08c53803e39f36}
+      \strng{editornamehash}{2b600bb748d48201d92236d4a4af293a}
+      \strng{editorfullhash}{7be182cbbb93b7585b08c53803e39f36}
+      \strng{editorfullhashraw}{7be182cbbb93b7585b08c53803e39f36}
+      \field{sortinit}{J}
+      \field{sortinithash}{b2f54a9081ace9966a7cb9413811edb4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{abstract}{Detection of toxic spans - detecting toxicity of contents in the granularity of tokens - is crucial for effective moderation of online discussions. The baseline approach for this problem using the transformer model is to add a token classification head to the language model and fine-tune the layers with the token labeled dataset. One of the limitations of such a baseline approach is the scarcity of labeled data. To improve the results, We studied leveraging existing public datasets for a related but different task of entire comment/sentence classification. We propose two approaches: the first approach fine-tunes transformer models that are pre-trained on sentence classification samples. In the second approach, we perform weak supervision with soft attention to learn token level labels from sentence labels. Our experiments show improvements in the F1 score over the baseline approach. The implementation has been released publicly.}
+      \field{booktitle}{Proceedings of the 15th {International} {Workshop} on {Semantic} {Evaluation} ({SemEval}-2021)}
+      \field{month}{8}
+      \field{shorttitle}{Entity at {SemEval}-2021 {Task} 5}
+      \field{title}{Entity at {SemEval}-2021 {Task} 5: {Weakly} {Supervised} {Token} {Labelling} for {Toxic} {Spans} {Detection}}
+      \field{urlday}{18}
+      \field{urlmonth}{4}
+      \field{urlyear}{2025}
+      \field{year}{2021}
+      \field{urldateera}{ce}
+      \field{pages}{935\bibrangedash 940}
+      \range{pages}{6}
+      \verb{doi}
+      \verb 10.18653/v1/2021.semeval-1.127
+      \endverb
+      \verb{file}
+      \verb Full Text PDF:C\:\\Users\\xchen\\Zotero\\storage\\3AMW36CW\\Jain and Naghshnejad - 2021 - Entity at SemEval-2021 Task 5 Weakly Supervised Token Labelling for Toxic Spans Detection.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://aclanthology.org/2021.semeval-1.127/
+      \endverb
+      \verb{url}
+      \verb https://aclanthology.org/2021.semeval-1.127/
+      \endverb
+    \endentry
+    \entry{jian_are_2024}{misc}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=290c6e681ad19108912689c3f111a20b}{%
+           family={Jian},
+           familyi={J\bibinitperiod},
+           given={Mingyue},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=867ea4114414dc44f1ce16f8e90143f9}{%
+           family={Siddharth},
+           familyi={S\bibinitperiod},
+           given={N.},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \strng{namehash}{6a23db386adfcc80fd2315818678e5e0}
+      \strng{fullhash}{6a23db386adfcc80fd2315818678e5e0}
+      \strng{fullhashraw}{6a23db386adfcc80fd2315818678e5e0}
+      \strng{bibnamehash}{6a23db386adfcc80fd2315818678e5e0}
+      \strng{authorbibnamehash}{6a23db386adfcc80fd2315818678e5e0}
+      \strng{authornamehash}{6a23db386adfcc80fd2315818678e5e0}
+      \strng{authorfullhash}{6a23db386adfcc80fd2315818678e5e0}
+      \strng{authorfullhashraw}{6a23db386adfcc80fd2315818678e5e0}
+      \field{sortinit}{J}
+      \field{sortinithash}{b2f54a9081ace9966a7cb9413811edb4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Large language models (LLMs) are trained on data assumed to include natural language pragmatics, but do they actually behave like pragmatic speakers? We attempt to answer this question using the Rational Speech Act (RSA) framework, which models pragmatic reasoning in human communication. Using the paradigm of a reference game constructed from the TUNA corpus, we score candidate referential utterances in both a state-of-the-art LLM (Llama3-8B-Instruct) and in the RSA model, comparing and contrasting these scores. Given that RSA requires defining alternative utterances and a truth-conditional meaning function, we explore such comparison for different choices of each of these requirements. We find that while scores from the LLM have some positive correlation with those from RSA, there isn't sufficient evidence to claim that it behaves like a pragmatic speaker. This initial study paves way for further targeted efforts exploring different models and settings, including human-subject evaluation, to see if LLMs truly can, or be made to, behave like pragmatic speakers.}
+      \field{journaltitle}{arXiv.org}
+      \field{month}{11}
+      \field{title}{Are {LLMs} good pragmatic speakers?}
+      \field{urlday}{12}
+      \field{urlmonth}{6}
+      \field{urlyear}{2025}
+      \field{year}{2024}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb Full Text PDF:C\:\\Users\\xchen\\Zotero\\storage\\AN5ULE53\\Jian and Siddharth - 2024 - Are LLMs good pragmatic speakers.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://arxiv.org/abs/2411.01562v1
+      \endverb
+      \verb{url}
+      \verb https://arxiv.org/abs/2411.01562v1
+      \endverb
+    \endentry
+    \entry{jiang_socio-cognitive_2017}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=89101e6dac385c00ae79e51d84c33396}{%
+           family={Jiang},
+           familyi={J\bibinitperiod},
+           given={Wangqi},
+           giveni={W\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \strng{namehash}{89101e6dac385c00ae79e51d84c33396}
+      \strng{fullhash}{89101e6dac385c00ae79e51d84c33396}
+      \strng{fullhashraw}{89101e6dac385c00ae79e51d84c33396}
+      \strng{bibnamehash}{89101e6dac385c00ae79e51d84c33396}
+      \strng{authorbibnamehash}{89101e6dac385c00ae79e51d84c33396}
+      \strng{authornamehash}{89101e6dac385c00ae79e51d84c33396}
+      \strng{authorfullhash}{89101e6dac385c00ae79e51d84c33396}
+      \strng{authorfullhashraw}{89101e6dac385c00ae79e51d84c33396}
+      \field{sortinit}{J}
+      \field{sortinithash}{b2f54a9081ace9966a7cb9413811edb4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{abstract}{The dominant trend in contemporary pragmatics has been information-biased, focusing on how information is transmitted from speaker to hearer, while the social and cultural side of communication has not been given the attention it deserves for effective communication. To redress the balance, this paper will expose the problems caused by the bias in information-based principles of Horn and Levinson, first taking the interpretation of an X expressions as an example. Then the author will turn to the other limitation of information-based principles, the restricted scope of application of their Q-principle and the entailment definition of informativeness. In place of Horn scales, the notion of Contrast Sets (CS), words and expressions that are opposed to each other in a particular context, will be proposed, as a further development on Hirschberg scales/posets (partially ordered sets). The most serious failing in information-biased pragmatics, however, is the lack of specification of contextual factors needed in pragmatic inference. Therefore, the author has specified the ingredients of Context as a necessary step toward the socio-cognitive approach. Context is first divided into the Linguistic (LC) and the Situational (SC), the latter further divided into Objective (Time, Place, and Topic) (SC(O)), and Subjective (Participant(s)) (SC(S)) which is itself divided into Intention, Knowledge, Interest, Emotion, Identity, and etc. On the basis of these amendments, the author builds up a model of pragmatic inference, consisting of 8 steps: 1) S makes U; 2) H assumes S observes CP; 3) H interprets U in LC; 4, 6, and 8) H determines Information of U; 5）SC (O) introduced; 7) SC(S) introduced; 9) H comes to Conclusion.}
+      \field{issn}{1613-365X}
+      \field{journaltitle}{Intercultural Pragmatics}
+      \field{month}{9}
+      \field{note}{Publisher: De Gruyter Mouton}
+      \field{number}{3}
+      \field{title}{A socio-cognitive approach to pragmatic inference}
+      \field{urlday}{4}
+      \field{urlmonth}{4}
+      \field{urlyear}{2026}
+      \field{volume}{14}
+      \field{year}{2017}
+      \field{urldateera}{ce}
+      \field{pages}{421\bibrangedash 451}
+      \range{pages}{31}
+      \verb{doi}
+      \verb 10.1515/ip-2017-0017
+      \endverb
+      \verb{urlraw}
+      \verb https://www.degruyterbrill.com/document/doi/10.1515/ip-2017-0017/html
+      \endverb
+      \verb{url}
+      \verb https://www.degruyterbrill.com/document/doi/10.1515/ip-2017-0017/html
+      \endverb
+      \keyw{contrast set,Horn scale,informativeness,Quantity,socio-cognitive approach}
+    \endentry
+    \entry{kecskes_paradox_2010}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=e79206560cccb409029646a137e503f9}{%
+           family={Kecskes},
+           familyi={K\bibinitperiod},
+           given={Istvan},
+           giveni={I\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \strng{namehash}{e79206560cccb409029646a137e503f9}
+      \strng{fullhash}{e79206560cccb409029646a137e503f9}
+      \strng{fullhashraw}{e79206560cccb409029646a137e503f9}
+      \strng{bibnamehash}{e79206560cccb409029646a137e503f9}
+      \strng{authorbibnamehash}{e79206560cccb409029646a137e503f9}
+      \strng{authornamehash}{e79206560cccb409029646a137e503f9}
+      \strng{authorfullhash}{e79206560cccb409029646a137e503f9}
+      \strng{authorfullhashraw}{e79206560cccb409029646a137e503f9}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{abstract}{Communication is not as smooth a process as current pragmatic theories depict it. In Rapaport’s words “We almost always fail […]. Yet we almost always nearly succeed: This is the paradox of communication” (Rapaport 2003: 402). This paper claims that there is a need for an approach that is able to explain this “bumpy road” by analyzing both the positive and negative features of the communicative process. The paper presents a socio-cognitive approach (SCA) to pragmatics that takes into account both the societal and individual factors including cooperation and egocentrism that, as claimed here, are not antagonistic phenomena in interaction. This approach is considered an alternative to current theories of pragmatics that do not give an adequate account of what really happens in the communicative process. They consider communication an idealistic, cooperation-based, context-dependent process in which speakers are supposed to carefully construct their utterances for the hearer taking into account all contextual factors and hearers do their best to figure out the intentions of the speakers. This approach relies mainly on the positive features of communication including cooperation, rapport and politeness while almost completely ignores the untidy, trial-and-error nature of communication and the importance of prior contexts captured in the individual use of linguistic units. The overemphasis on cooperative, societal, contextual factors has led to disregard individual factors such as egocentrism and salience that are as important contributors to the communicative process as cooperation, context and rapport. The socio-cognitive approach is presented as a theoretical framework to incorporate and reconcile two seemingly antagonistic sides of the communicative process and explain the dynamic interplay of prior and actual situational contexts.}
+      \field{issn}{1878-9714, 1878-9722}
+      \field{journaltitle}{Pragmatics and Society}
+      \field{month}{1}
+      \field{note}{Publisher: John Benjamins}
+      \field{number}{1}
+      \field{shorttitle}{The paradox of communication}
+      \field{title}{The paradox of communication: {Socio}-cognitive approach to pragmatics}
+      \field{urlday}{4}
+      \field{urlmonth}{4}
+      \field{urlyear}{2026}
+      \field{volume}{1}
+      \field{year}{2010}
+      \field{urldateera}{ce}
+      \field{pages}{50\bibrangedash 73}
+      \range{pages}{24}
+      \verb{doi}
+      \verb 10.1075/ps.1.1.04kec
+      \endverb
+      \verb{file}
+      \verb Snapshot:C\:\\Users\\xchen\\Zotero\\storage\\JX3DYZTC\\ps.1.1.html:text/html
+      \endverb
+      \verb{urlraw}
+      \verb https://www.jbe-platform.com/content/journals/10.1075/ps.1.1.04kec
+      \endverb
+      \verb{url}
+      \verb https://www.jbe-platform.com/content/journals/10.1075/ps.1.1.04kec
+      \endverb
+    \endentry
+    \entry{khorsheed_closer_2023}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=cef668c75f91ecb47740edb96c515cb4}{%
+           family={Khorsheed},
+           familyi={K\bibinitperiod},
+           given={Ahmed},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=99bdf94075f3e218a6f6ff005daa9aff}{%
+           family={Gotzner},
+           familyi={G\bibinitperiod},
+           given={Nicole},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {English}%
+      }
+      \strng{namehash}{5695bec5ee8f0ed1a755d570f30794b4}
+      \strng{fullhash}{5695bec5ee8f0ed1a755d570f30794b4}
+      \strng{fullhashraw}{5695bec5ee8f0ed1a755d570f30794b4}
+      \strng{bibnamehash}{5695bec5ee8f0ed1a755d570f30794b4}
+      \strng{authorbibnamehash}{5695bec5ee8f0ed1a755d570f30794b4}
+      \strng{authornamehash}{5695bec5ee8f0ed1a755d570f30794b4}
+      \strng{authorfullhash}{5695bec5ee8f0ed1a755d570f30794b4}
+      \strng{authorfullhashraw}{5695bec5ee8f0ed1a755d570f30794b4}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{abstract}{For more than twenty years now, studies in experimental pragmatics have provided invaluable insights into the cognitive processes involved in deriving scalar implicatures and achieving inferential comprehension. However, these studies have always reported a notable degree of variability that remained inadequately discussed in the literature. For instance, upon closer inspection of the reports, one can always find a group of individuals who tend to be largely pragmatic, overwhelmingly logical, and sometimes mixed not showing a clear preference. There also exist newly-devised paradigms that prompt a radically different type of response than other paradigms, and thus new evidence casting doubt on long-established findings in the field. More recent reports on scalar diversity further suggest that differences in the semantic structure of scalar words can lead to differing rates of scalar implicatures and influence the time invested in pragmatic processing. Indeed, one can contend that the current empirical landscape on scalar implicatures can be characterized as having three primary sources of variability: inter-individual, methodological, and linguistic. What factor or factors are behind these patterns of variability, and how can we interpret them in light of a pragmatic theory? This paper has a twofold objective: one is to review the previous experimental record on scalar implicatures from variability-based lenses, and the other to discuss the factor(s) that could account for this observed variability in the literature. Avenues for future research are provided.}
+      \field{issn}{2297-900X}
+      \field{journaltitle}{Frontiers in Communication}
+      \field{month}{6}
+      \field{note}{Publisher: Frontiers}
+      \field{shorttitle}{A closer look at the sources of variability in scalar implicature derivation}
+      \field{title}{A closer look at the sources of variability in scalar implicature derivation: a review}
+      \field{urlday}{4}
+      \field{urlmonth}{4}
+      \field{urlyear}{2026}
+      \field{volume}{8}
+      \field{year}{2023}
+      \field{urldateera}{ce}
+      \verb{doi}
+      \verb 10.3389/fcomm.2023.1187970
+      \endverb
+      \verb{file}
+      \verb Full Text PDF:C\:\\Users\\xchen\\Zotero\\storage\\KCP5KDJX\\Khorsheed and Gotzner - 2023 - A closer look at the sources of variability in scalar implicature derivation a review.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2023.1187970/full
+      \endverb
+      \verb{url}
+      \verb https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2023.1187970/full
+      \endverb
+      \keyw{pragmatics,semantics,scalar implicature,scales,testing paradigms,variability}
+    \endentry
+    \entry{liu_pragmatic_2025}{misc}{}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=0482f93f9d39adb5d36fa45912101900}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Guangliang},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c6649d02b24225ca4c9012cee6c790de}{%
+           family={Chen},
+           familyi={C\bibinitperiod},
+           given={Xi},
+           giveni={X\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6098a74a59ba405ef40e766ebb54a748}{%
+           family={Chen},
+           familyi={C\bibinitperiod},
+           given={Bocheng},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1a32c43f0d3544397df0b4e161a8905e}{%
+           family={Zhang},
+           familyi={Z\bibinitperiod},
+           given={Xitong},
+           giveni={X\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9f0248bd41e3af97d75b5c172049c36f}{%
+           family={Johnson},
+           familyi={J\bibinitperiod},
+           given={Kristen},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {arXiv}%
+      }
+      \strng{namehash}{4a65310774037034b01587c4ff081db4}
+      \strng{fullhash}{94005fe94ca418c23e4b6144874c6523}
+      \strng{fullhashraw}{94005fe94ca418c23e4b6144874c6523}
+      \strng{bibnamehash}{94005fe94ca418c23e4b6144874c6523}
+      \strng{authorbibnamehash}{94005fe94ca418c23e4b6144874c6523}
+      \strng{authornamehash}{4a65310774037034b01587c4ff081db4}
+      \strng{authorfullhash}{94005fe94ca418c23e4b6144874c6523}
+      \strng{authorfullhashraw}{94005fe94ca418c23e4b6144874c6523}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{abstract}{Moral reasoning has emerged as a promising research direction for Large Language Models (LLMs), yet achieving generalization remains a central challenge. From a linguistic standpoint, this difficulty arises because LLMs are adept at capturing distributional semantics, which fundamentally differs from the morals which operate at the pragmatic level. This paper investigates how LLMs can achieve generalized moral reasoning despite their reliance on distributional semantics. We propose pragmatic inference methods grounded in moral foundations theory, which leverage contextual information at each step to bridge the pragmatic gap and guide LLMs in connecting moral foundations with moral reasoning objectives. Experimental results demonstrate that our approach significantly enhances LLMs' generalization in moral reasoning, providing a foundation for future research grounded in moral foundations theory.}
+      \field{month}{9}
+      \field{note}{arXiv:2509.24102 [cs]}
+      \field{shorttitle}{Pragmatic {Inference} for {Moral} {Reasoning} {Acquisition}}
+      \field{title}{Pragmatic {Inference} for {Moral} {Reasoning} {Acquisition}: {Generalization} via {Distributional} {Semantics}}
+      \field{urlday}{2}
+      \field{urlmonth}{10}
+      \field{urlyear}{2025}
+      \field{year}{2025}
+      \field{urldateera}{ce}
+      \verb{doi}
+      \verb 10.48550/arXiv.2509.24102
+      \endverb
+      \verb{file}
+      \verb Preprint PDF:C\:\\Users\\xchen\\Zotero\\storage\\55Y5ZX7R\\Liu et al. - 2025 - Pragmatic Inference for Moral Reasoning Acquisition Generalization via Distributional Semantics.pdf:application/pdf;Snapshot:C\:\\Users\\xchen\\Zotero\\storage\\973V5AU7\\2509.html:text/html
+      \endverb
+      \verb{urlraw}
+      \verb http://arxiv.org/abs/2509.24102
+      \endverb
+      \verb{url}
+      \verb http://arxiv.org/abs/2509.24102
+      \endverb
+      \keyw{Computer Science - Computation and Language}
+    \endentry
+    \entry{lu_facilitating_2023}{inproceedings}{}{}
+      \name{author}{6}{}{%
+        {{un=0,uniquepart=base,hash=6af0d20ece6285b8324ec578e84762ab}{%
+           family={Lu},
+           familyi={L\bibinitperiod},
+           given={Junyu},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ddf175b31119450d65155395a464d4cc}{%
+           family={Xu},
+           familyi={X\bibinitperiod},
+           given={Bo},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1d6ecd43182620c7bc43a7d49a82f714}{%
+           family={Zhang},
+           familyi={Z\bibinitperiod},
+           given={Xiaokun},
+           giveni={X\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=01779557da94b0d82c26215d151b1925}{%
+           family={Min},
+           familyi={M\bibinitperiod},
+           given={Changrong},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d358854fc0ad71b236150fe3003a7fe6}{%
+           family={Yang},
+           familyi={Y\bibinitperiod},
+           given={Liang},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f461057ca4306bb49efb758f4e026a73}{%
+           family={Lin},
+           familyi={L\bibinitperiod},
+           given={Hongfei},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+      }
+      \name{editor}{3}{}{%
+        {{hash=d41347f273c226091f12a17225bb356a}{%
+           family={Rogers},
+           familyi={R\bibinitperiod},
+           given={Anna},
+           giveni={A\bibinitperiod}}}%
+        {{hash=a4f042894bd8d9a67882ad8fe0c379ce}{%
+           family={Boyd-Graber},
+           familyi={B\bibinithyphendelim G\bibinitperiod},
+           given={Jordan},
+           giveni={J\bibinitperiod}}}%
+        {{hash=c1848c9de6e6dd0f9eaf2c08799e9e2f}{%
+           family={Okazaki},
+           familyi={O\bibinitperiod},
+           given={Naoaki},
+           giveni={N\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Toronto, Canada}%
+      }
+      \list{publisher}{1}{%
+        {Association for Computational Linguistics}%
+      }
+      \strng{namehash}{aed0591ac9c020947daaf36fde76d7c1}
+      \strng{fullhash}{c951f5341d06fae7a2d345a36870a15a}
+      \strng{fullhashraw}{c951f5341d06fae7a2d345a36870a15a}
+      \strng{bibnamehash}{c951f5341d06fae7a2d345a36870a15a}
+      \strng{authorbibnamehash}{c951f5341d06fae7a2d345a36870a15a}
+      \strng{authornamehash}{aed0591ac9c020947daaf36fde76d7c1}
+      \strng{authorfullhash}{c951f5341d06fae7a2d345a36870a15a}
+      \strng{authorfullhashraw}{c951f5341d06fae7a2d345a36870a15a}
+      \strng{editorbibnamehash}{d48170eb3f2753595c93a652fafe3e7a}
+      \strng{editornamehash}{d48170eb3f2753595c93a652fafe3e7a}
+      \strng{editorfullhash}{d48170eb3f2753595c93a652fafe3e7a}
+      \strng{editorfullhashraw}{d48170eb3f2753595c93a652fafe3e7a}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{abstract}{The widespread dissemination of toxic online posts is increasingly damaging to society. However, research on detecting toxic language in Chinese has lagged significantly due to limited datasets. Existing datasets suffer from a lack of fine-grained annotations, such as the toxic type and expressions with indirect toxicity. These fine-grained annotations are crucial factors for accurately detecting the toxicity of posts involved with lexical knowledge, which has been a challenge for researchers. To tackle this problem, we facilitate the fine-grained detection of Chinese toxic language by building a new dataset with benchmark results. First, we devised Monitor Toxic Frame, a hierarchical taxonomy to analyze the toxic type and expressions. Then, we built a fine-grained dataset ToxiCN, including both direct and indirect toxic samples. ToxiCN is based on an insulting vocabulary containing implicit profanity. We further propose a benchmark model, Toxic Knowledge Enhancement (TKE), by incorporating lexical features to detect toxic language. We demonstrate the usability of ToxiCN and the effectiveness of TKE based on a systematic quantitative and qualitative analysis.}
+      \field{booktitle}{Proceedings of the 61st {Annual} {Meeting} of the {Association} for {Computational} {Linguistics} ({Volume} 1: {Long} {Papers})}
+      \field{month}{7}
+      \field{shorttitle}{Facilitating {Fine}-grained {Detection} of {Chinese} {Toxic} {Language}}
+      \field{title}{Facilitating {Fine}-grained {Detection} of {Chinese} {Toxic} {Language}: {Hierarchical} {Taxonomy}, {Resources}, and {Benchmarks}}
+      \field{urlday}{20}
+      \field{urlmonth}{4}
+      \field{urlyear}{2025}
+      \field{year}{2023}
+      \field{urldateera}{ce}
+      \field{pages}{16235\bibrangedash 16250}
+      \range{pages}{16}
+      \verb{doi}
+      \verb 10.18653/v1/2023.acl-long.898
+      \endverb
+      \verb{file}
+      \verb Full Text PDF:C\:\\Users\\xchen\\Zotero\\storage\\PZMGWGHF\\Lu et al. - 2023 - Facilitating Fine-grained Detection of Chinese Toxic Language Hierarchical Taxonomy, Resources, and.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://aclanthology.org/2023.acl-long.898/
+      \endverb
+      \verb{url}
+      \verb https://aclanthology.org/2023.acl-long.898/
+      \endverb
+    \endentry
+    \entry{mazzone_pragmatics_2009}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=ed27c555fe2c0b6fb0c7bb6da29995a4}{%
+           family={Mazzone},
+           familyi={M\bibinitperiod},
+           given={Marco},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \strng{namehash}{ed27c555fe2c0b6fb0c7bb6da29995a4}
+      \strng{fullhash}{ed27c555fe2c0b6fb0c7bb6da29995a4}
+      \strng{fullhashraw}{ed27c555fe2c0b6fb0c7bb6da29995a4}
+      \strng{bibnamehash}{ed27c555fe2c0b6fb0c7bb6da29995a4}
+      \strng{authorbibnamehash}{ed27c555fe2c0b6fb0c7bb6da29995a4}
+      \strng{authornamehash}{ed27c555fe2c0b6fb0c7bb6da29995a4}
+      \strng{authorfullhash}{ed27c555fe2c0b6fb0c7bb6da29995a4}
+      \strng{authorfullhashraw}{ed27c555fe2c0b6fb0c7bb6da29995a4}
+      \field{extraname}{1}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{abstract}{Abstract The importance of intention reading for communication has already been emphasized many years ago by Paul Grice. More recently, the rich debate on “theory of mind” has convinced many that intention reading may in fact play a key role also in current, cognitively oriented theories of pragmatics: Relevance Theory is a case in point. On a close analysis, however, it is far from clear that RT may really accommodate the idea that intention reading drives comprehension. Here I examine RT's difficulties with that idea, and propose a framework where intention reading is actually assigned a significant role. This framework is compatible with RT's account of a unified, automatic mechanism of interpretation in lexical pragmatics, to the extent that the account shares many features of associative and constraint-based explanations of other linguistic phenomena. In fact, my suggestion is that our sensitivity to others' intentions depends crucially on the availability of specific patterns of intentional behaviour grounded in social regularities. In other words, intention reading would be just a case, though a very special one, of pattern recognition.}
+      \field{month}{1}
+      \field{note}{Publisher: Brill}
+      \field{shorttitle}{Pragmatics and {Cognition}}
+      \field{title}{Pragmatics and {Cognition}: {Intentions} and {Pattern} {Recognition} in {Context}}
+      \field{urlday}{4}
+      \field{urlmonth}{4}
+      \field{urlyear}{2026}
+      \field{year}{2009}
+      \field{urldateera}{ce}
+      \verb{doi}
+      \verb 10.1163/187730909X12535267111615
+      \endverb
+      \verb{urlraw}
+      \verb https://brill.com/view/journals/irp/1/2/article-p321_4.xml
+      \endverb
+      \verb{url}
+      \verb https://brill.com/view/journals/irp/1/2/article-p321_4.xml
+      \endverb
+      \keyw{COMPREHENSION,ASSOCIATIONS,GOALS,RELEVANCE,SOCIAL REGULARITIES}
+    \endentry
+    \entry{mazzone_schemata_2011}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=ed27c555fe2c0b6fb0c7bb6da29995a4}{%
+           family={Mazzone},
+           familyi={M\bibinitperiod},
+           given={Marco},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{ed27c555fe2c0b6fb0c7bb6da29995a4}
+      \strng{fullhash}{ed27c555fe2c0b6fb0c7bb6da29995a4}
+      \strng{fullhashraw}{ed27c555fe2c0b6fb0c7bb6da29995a4}
+      \strng{bibnamehash}{ed27c555fe2c0b6fb0c7bb6da29995a4}
+      \strng{authorbibnamehash}{ed27c555fe2c0b6fb0c7bb6da29995a4}
+      \strng{authornamehash}{ed27c555fe2c0b6fb0c7bb6da29995a4}
+      \strng{authorfullhash}{ed27c555fe2c0b6fb0c7bb6da29995a4}
+      \strng{authorfullhashraw}{ed27c555fe2c0b6fb0c7bb6da29995a4}
+      \field{extraname}{2}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{abstract}{The notion of schema has been given a major role by Recanati within his conception of primary pragmatic processes, conceived as a type of associative process. I intend to show that Recanati's considerations on schemata may challenge the relevance theorist's argument against associative explanations in pragmatics, and support an argument in favor of associative (versus inferential) explanations. More generally, associative relations can be shown to be schematic, that is, they have enough structure to license inferential effects without any appeal to genuine inferential processes. Associative processes are thus able to explain a number of pragmatic and linguistic phenomena which have instead been thought to require specialized inferential processes.}
+      \field{issn}{0378-2166}
+      \field{journaltitle}{Journal of Pragmatics}
+      \field{month}{6}
+      \field{number}{8}
+      \field{title}{Schemata and associative processes in pragmatics}
+      \field{urlday}{15}
+      \field{urlmonth}{2}
+      \field{urlyear}{2025}
+      \field{volume}{43}
+      \field{year}{2011}
+      \field{urldateera}{ce}
+      \field{pages}{2148\bibrangedash 2159}
+      \range{pages}{12}
+      \verb{doi}
+      \verb 10.1016/j.pragma.2011.01.009
+      \endverb
+      \verb{file}
+      \verb ScienceDirect Snapshot:C\:\\Users\\xchen\\Zotero\\storage\\T43TXHIE\\S0378216611000245.html:text/html;Submitted Version:C\:\\Users\\xchen\\Zotero\\storage\\MVVAILVU\\Mazzone - 2011 - Schemata and associative processes in pragmatics.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://www.sciencedirect.com/science/article/pii/S0378216611000245
+      \endverb
+      \verb{url}
+      \verb https://www.sciencedirect.com/science/article/pii/S0378216611000245
+      \endverb
+      \keyw{Inference,Associative processes,Schemata}
+    \endentry
+    \entry{pavlopoulos_detection_2022}{inproceedings}{}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=0e8159430aa7a734ad3f752a91521687}{%
+           family={Pavlopoulos},
+           familyi={P\bibinitperiod},
+           given={John},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f8f770ef9750de28029d34f0144ae03e}{%
+           family={Laugier},
+           familyi={L\bibinitperiod},
+           given={Leo},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6e3868848be8e6b4ffbf4e8b4cee623b}{%
+           family={Xenos},
+           familyi={X\bibinitperiod},
+           given={Alexandros},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7771f61ddf0fe51cc636aca5f99f4e4d}{%
+           family={Sorensen},
+           familyi={S\bibinitperiod},
+           given={Jeffrey},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f0eb468c6aca741748e9e2652aa90c75}{%
+           family={Androutsopoulos},
+           familyi={A\bibinitperiod},
+           given={Ion},
+           giveni={I\bibinitperiod},
+           givenun=0}}%
+      }
+      \name{editor}{3}{}{%
+        {{hash=d0bc8f5f636cd15bd288897f91468b6e}{%
+           family={Muresan},
+           familyi={M\bibinitperiod},
+           given={Smaranda},
+           giveni={S\bibinitperiod}}}%
+        {{hash=b1e0f88aae37cfd1c213a370797c03b3}{%
+           family={Nakov},
+           familyi={N\bibinitperiod},
+           given={Preslav},
+           giveni={P\bibinitperiod}}}%
+        {{hash=f6f9fb78091bb2bfb2914d20d4cbd3ef}{%
+           family={Villavicencio},
+           familyi={V\bibinitperiod},
+           given={Aline},
+           giveni={A\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Dublin, Ireland}%
+      }
+      \list{publisher}{1}{%
+        {Association for Computational Linguistics}%
+      }
+      \strng{namehash}{b013ab614ea50fc6a741675dd83f2cd8}
+      \strng{fullhash}{11749de0fdd4d7beae67213e8357919f}
+      \strng{fullhashraw}{11749de0fdd4d7beae67213e8357919f}
+      \strng{bibnamehash}{11749de0fdd4d7beae67213e8357919f}
+      \strng{authorbibnamehash}{11749de0fdd4d7beae67213e8357919f}
+      \strng{authornamehash}{b013ab614ea50fc6a741675dd83f2cd8}
+      \strng{authorfullhash}{11749de0fdd4d7beae67213e8357919f}
+      \strng{authorfullhashraw}{11749de0fdd4d7beae67213e8357919f}
+      \strng{editorbibnamehash}{fcdf09816a280b295b4bcc26f6453221}
+      \strng{editornamehash}{fcdf09816a280b295b4bcc26f6453221}
+      \strng{editorfullhash}{fcdf09816a280b295b4bcc26f6453221}
+      \strng{editorfullhashraw}{fcdf09816a280b295b4bcc26f6453221}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{We study the task of toxic spans detection, which concerns the detection of the spans that make a text toxic, when detecting such spans is possible. We introduce a dataset for this task, ToxicSpans, which we release publicly. By experimenting with several methods, we show that sequence labeling models perform best, but methods that add generic rationale extraction mechanisms on top of classifiers trained to predict if a post is toxic or not are also surprisingly promising. Finally, we use ToxicSpans and systems trained on it, to provide further analysis of state-of-the-art toxic to non-toxic transfer systems, as well as of human performance on that latter task. Our work highlights challenges in finer toxicity detection and mitigation.}
+      \field{booktitle}{Proceedings of the 60th {Annual} {Meeting} of the {Association} for {Computational} {Linguistics} ({Volume} 1: {Long} {Papers})}
+      \field{month}{5}
+      \field{title}{From the {Detection} of {Toxic} {Spans} in {Online} {Discussions} to the {Analysis} of {Toxic}-to-{Civil} {Transfer}}
+      \field{urlday}{20}
+      \field{urlmonth}{4}
+      \field{urlyear}{2025}
+      \field{year}{2022}
+      \field{urldateera}{ce}
+      \field{pages}{3721\bibrangedash 3734}
+      \range{pages}{14}
+      \verb{doi}
+      \verb 10.18653/v1/2022.acl-long.259
+      \endverb
+      \verb{file}
+      \verb Full Text PDF:C\:\\Users\\xchen\\Zotero\\storage\\3ATVQQFS\\Pavlopoulos et al. - 2022 - From the Detection of Toxic Spans in Online Discussions to the Analysis of Toxic-to-Civil Transfer.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://aclanthology.org/2022.acl-long.259/
+      \endverb
+      \verb{url}
+      \verb https://aclanthology.org/2022.acl-long.259/
+      \endverb
+    \endentry
+    \entry{recanati_literal_2003}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=36e2eb9860581264d969871f7cfa84c6}{%
+           family={Recanati},
+           familyi={R\bibinitperiod},
+           given={François},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Cambridge}%
+      }
+      \list{publisher}{1}{%
+        {Cambridge University Press}%
+      }
+      \strng{namehash}{36e2eb9860581264d969871f7cfa84c6}
+      \strng{fullhash}{36e2eb9860581264d969871f7cfa84c6}
+      \strng{fullhashraw}{36e2eb9860581264d969871f7cfa84c6}
+      \strng{bibnamehash}{36e2eb9860581264d969871f7cfa84c6}
+      \strng{authorbibnamehash}{36e2eb9860581264d969871f7cfa84c6}
+      \strng{authornamehash}{36e2eb9860581264d969871f7cfa84c6}
+      \strng{authorfullhash}{36e2eb9860581264d969871f7cfa84c6}
+      \strng{authorfullhashraw}{36e2eb9860581264d969871f7cfa84c6}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{According to the dominant position among philosophers of language today, we can legitimately ascribe determinate contents (such as truth-conditions) to natural language sentences, independently of what the speaker actually means. This view contrasts with that held by ordinary language philosophers fifty years ago: according to them, speech acts, not sentences, are the primary bearers of content. François Recanati argues for the relevance of this controversy to the current debate about semantics and pragmatics. Is 'what is said' (as opposed to merely implied) determined by linguistic conventions, or is it an aspect of 'speaker's meaning'? Do we need pragmatics to fix truth-conditions? What is 'literal meaning'? To what extent is semantic composition a creative process? How pervasive is context-sensitivity? Recanati provides an original and insightful defence of 'contextualism', and offers an informed survey of the spectrum of positions held by linguists and philosophers working at the semantics/pragmatics interface.}
+      \field{isbn}{978-0-521-79246-2}
+      \field{title}{Literal {Meaning}}
+      \field{urlday}{4}
+      \field{urlmonth}{4}
+      \field{urlyear}{2026}
+      \field{year}{2003}
+      \field{urldateera}{ce}
+      \verb{doi}
+      \verb 10.1017/CBO9780511615382
+      \endverb
+      \verb{file}
+      \verb Snapshot:C\:\\Users\\xchen\\Zotero\\storage\\9W4KJ3KR\\B9A2F7F07A7718A05996237E5D30898C.html:text/html
+      \endverb
+      \verb{urlraw}
+      \verb https://www.cambridge.org/core/books/literal-meaning/B9A2F7F07A7718A05996237E5D30898C
+      \endverb
+      \verb{url}
+      \verb https://www.cambridge.org/core/books/literal-meaning/B9A2F7F07A7718A05996237E5D30898C
+      \endverb
+    \endentry
+    \entry{ruis_goldilocks_2023}{misc}{}{}
+      \name{author}{6}{}{%
+        {{un=0,uniquepart=base,hash=09deba3deb73ae002a160eb677cb306c}{%
+           family={Ruis},
+           familyi={R\bibinitperiod},
+           given={Laura},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=88c18330092f6235ea218c58a5b0249f}{%
+           family={Khan},
+           familyi={K\bibinitperiod},
+           given={Akbir},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=865b3a07920bcd999406ae3062b413fa}{%
+           family={Biderman},
+           familyi={B\bibinitperiod},
+           given={Stella},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c26c60500cfffd20972310345c0a7a96}{%
+           family={Hooker},
+           familyi={H\bibinitperiod},
+           given={Sara},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b3ff4029884ead9928954ea33714192c}{%
+           family={Rocktäschel},
+           familyi={R\bibinitperiod},
+           given={Tim},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e03325308d4d207f32caeecad362f184}{%
+           family={Grefenstette},
+           familyi={G\bibinitperiod},
+           given={Edward},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {arXiv}%
+      }
+      \strng{namehash}{bcce048fd7dcd7a6c0100b0d558096bd}
+      \strng{fullhash}{c74c43ecad0a4a064206959e41b716bd}
+      \strng{fullhashraw}{c74c43ecad0a4a064206959e41b716bd}
+      \strng{bibnamehash}{c74c43ecad0a4a064206959e41b716bd}
+      \strng{authorbibnamehash}{c74c43ecad0a4a064206959e41b716bd}
+      \strng{authornamehash}{bcce048fd7dcd7a6c0100b0d558096bd}
+      \strng{authorfullhash}{c74c43ecad0a4a064206959e41b716bd}
+      \strng{authorfullhashraw}{c74c43ecad0a4a064206959e41b716bd}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{abstract}{Despite widespread use of LLMs as conversational agents, evaluations of performance fail to capture a crucial aspect of communication: interpreting language in context -- incorporating its pragmatics. Humans interpret language using beliefs and prior knowledge about the world. For example, we intuitively understand the response "I wore gloves" to the question "Did you leave fingerprints?" as meaning "No". To investigate whether LLMs have the ability to make this type of inference, known as an implicature, we design a simple task and evaluate four categories of widely used state-of-the-art models. We find that, despite only evaluating on utterances that require a binary inference (yes or no), models in three of these categories perform close to random. However, LLMs instruction-tuned at the example-level perform significantly better. These results suggest that certain fine-tuning strategies are far better at inducing pragmatic understanding in models. We present our findings as the starting point for further research into evaluating how LLMs interpret language in context and to drive the development of more pragmatic and useful models of human discourse.}
+      \field{annotation}{Comment: Accepted as Spotlight at NeurIPS 2023}
+      \field{month}{12}
+      \field{note}{arXiv:2210.14986 [cs]}
+      \field{shorttitle}{The {Goldilocks} of {Pragmatic} {Understanding}}
+      \field{title}{The {Goldilocks} of {Pragmatic} {Understanding}: {Fine}-{Tuning} {Strategy} {Matters} for {Implicature} {Resolution} by {LLMs}}
+      \field{urlday}{17}
+      \field{urlmonth}{12}
+      \field{urlyear}{2024}
+      \field{year}{2023}
+      \field{urldateera}{ce}
+      \verb{doi}
+      \verb 10.48550/arXiv.2210.14986
+      \endverb
+      \verb{file}
+      \verb Preprint PDF:C\:\\Users\\xchen\\Zotero\\storage\\R6R82Y9M\\Ruis et al. - 2023 - The Goldilocks of Pragmatic Understanding Fine-Tuning Strategy Matters for Implicature Resolution b.pdf:application/pdf;Snapshot:C\:\\Users\\xchen\\Zotero\\storage\\X4D84PMY\\2210.html:text/html
+      \endverb
+      \verb{urlraw}
+      \verb http://arxiv.org/abs/2210.14986
+      \endverb
+      \verb{url}
+      \verb http://arxiv.org/abs/2210.14986
+      \endverb
+      \keyw{Computer Science - Computation and Language}
+    \endentry
+    \entry{satariano_silent_2021}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=229e6692ecc6fd5e59fbda5653075cf1}{%
+           family={Satariano},
+           familyi={S\bibinitperiod},
+           given={Adam},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9ca61594559d049cf4c96ecdec471a01}{%
+           family={Isaac},
+           familyi={I\bibinitperiod},
+           given={Mike},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {en-US}%
+      }
+      \strng{namehash}{b88f51b5c652f8c23395fd829a0aa83c}
+      \strng{fullhash}{b88f51b5c652f8c23395fd829a0aa83c}
+      \strng{fullhashraw}{b88f51b5c652f8c23395fd829a0aa83c}
+      \strng{bibnamehash}{b88f51b5c652f8c23395fd829a0aa83c}
+      \strng{authorbibnamehash}{b88f51b5c652f8c23395fd829a0aa83c}
+      \strng{authornamehash}{b88f51b5c652f8c23395fd829a0aa83c}
+      \strng{authorfullhash}{b88f51b5c652f8c23395fd829a0aa83c}
+      \strng{authorfullhashraw}{b88f51b5c652f8c23395fd829a0aa83c}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{abstract}{The social network has constructed a vast infrastructure to keep toxic material off its platform. At the center of it is Accenture, the blue-chip consulting firm.}
+      \field{chapter}{Technology}
+      \field{issn}{0362-4331}
+      \field{journaltitle}{The New York Times}
+      \field{month}{8}
+      \field{title}{The {Silent} {Partner} {Cleaning} {Up} {Facebook} for \$500 {Million} a {Year}}
+      \field{urlday}{4}
+      \field{urlmonth}{4}
+      \field{urlyear}{2026}
+      \field{year}{2021}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb Snapshot:C\:\\Users\\xchen\\Zotero\\storage\\PN4592L2\\facebook-accenture-content-moderation.html:text/html
+      \endverb
+      \verb{urlraw}
+      \verb https://www.nytimes.com/2021/08/31/technology/facebook-accenture-content-moderation.html
+      \endverb
+      \verb{url}
+      \verb https://www.nytimes.com/2021/08/31/technology/facebook-accenture-content-moderation.html
+      \endverb
+      \keyw{Accenture Ltd,Consultants,Facebook Inc,Labor and Jobs,Mental Health and Disorders,Rumors and Misinformation,Social Media,Suits and Litigation (Civil),Sweet,Julie,Wages and Salaries,Workplace Hazards and Violations}
+    \endentry
+    \entry{sperber_relevance_1995}{book}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=668bce40d496b0ee9fba07b4b1040e79}{%
+           family={Sperber},
+           familyi={S\bibinitperiod},
+           given={Dan},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=02dcbcb2e3bdd28d91bb7ffa240f3af9}{%
+           family={Wilson},
+           familyi={W\bibinitperiod},
+           given={Deirdre},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {und;eng}%
+      }
+      \list{publisher}{1}{%
+        {Blackwell}%
+      }
+      \strng{namehash}{c1ad49f37b6a32894aff6a63af754835}
+      \strng{fullhash}{c1ad49f37b6a32894aff6a63af754835}
+      \strng{fullhashraw}{c1ad49f37b6a32894aff6a63af754835}
+      \strng{bibnamehash}{c1ad49f37b6a32894aff6a63af754835}
+      \strng{authorbibnamehash}{c1ad49f37b6a32894aff6a63af754835}
+      \strng{authornamehash}{c1ad49f37b6a32894aff6a63af754835}
+      \strng{authorfullhash}{c1ad49f37b6a32894aff6a63af754835}
+      \strng{authorfullhashraw}{c1ad49f37b6a32894aff6a63af754835}
+      \field{extraname}{1}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{edition}{2nd ed.}
+      \field{isbn}{978-0-631-19878-9}
+      \field{shorttitle}{Relevance}
+      \field{title}{Relevance: communication and cognition.}
+      \field{year}{1995}
+      \keyw{Communication,Man Communication,Philosophy}
+    \endentry
+    \entry{sperber_remarks_1997}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=668bce40d496b0ee9fba07b4b1040e79}{%
+           family={Sperber},
+           familyi={S\bibinitperiod},
+           given={Dan},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=02dcbcb2e3bdd28d91bb7ffa240f3af9}{%
+           family={Wilson},
+           familyi={W\bibinitperiod},
+           given={Deirdre},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{c1ad49f37b6a32894aff6a63af754835}
+      \strng{fullhash}{c1ad49f37b6a32894aff6a63af754835}
+      \strng{fullhashraw}{c1ad49f37b6a32894aff6a63af754835}
+      \strng{bibnamehash}{c1ad49f37b6a32894aff6a63af754835}
+      \strng{authorbibnamehash}{c1ad49f37b6a32894aff6a63af754835}
+      \strng{authornamehash}{c1ad49f37b6a32894aff6a63af754835}
+      \strng{authorfullhash}{c1ad49f37b6a32894aff6a63af754835}
+      \strng{authorfullhashraw}{c1ad49f37b6a32894aff6a63af754835}
+      \field{extraname}{2}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{abstract}{A discussion of relevance theory, \& how it relates to the cognitive \& social science domains notes the need to incorporate both into an adequate theory. It is suggested that the sociological aspects of the model have been neglected \& that more attention needs to be paid to how verbal communication conveys social claims \& attitudes \& plays a role in the negotiation of mutual relationships. A basic claim of relevance theory -- ie, that pursuit of relevance is a constant in human mental life -- allows people to "read" each other. A second claim presented is that ostensive communication creates precise expectations of relevance in others. It is concluded that the psychological \& microsociological mechanisms in nonostensive interaction (information simply made either intentionally or unintentionally manifest) have not been adequately described. 22 References. Adapted from the source document.}
+      \field{issn}{0167-8507}
+      \field{journaltitle}{Multilingua - Journal of Cross-Cultural and Interlanguage Communication}
+      \field{number}{2}
+      \field{title}{Remarks on relevance theory and the social sciences}
+      \field{volume}{16}
+      \field{year}{1997}
+      \field{pages}{145\bibrangedash 152}
+      \range{pages}{8}
+      \verb{doi}
+      \verb 10.1515/mult.1997.16.2-3.145
+      \endverb
+      \keyw{Interpersonal Communication ; Verbal Communication ; Pragmatics ; Sociolinguistics ; Social Theories ; Sociology of Language and the Arts; Sociology of Language/Sociolinguistics ; Article;}
+    \endentry
+    \entry{sravanthi_pub_2024}{misc}{}{}
+      \name{author}{6}{}{%
+        {{un=0,uniquepart=base,hash=5ea55d8e80e9a4b7496b8944f770b6d4}{%
+           family={Sravanthi},
+           familyi={S\bibinitperiod},
+           given={Settaluri\bibnamedelima Lakshmi},
+           giveni={S\bibinitperiod\bibinitdelim L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=2d15fb0826bc92eed6551c956aae5689}{%
+           family={Doshi},
+           familyi={D\bibinitperiod},
+           given={Meet},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=440b4ada195de95d607841ae0eade78c}{%
+           family={Kalyan},
+           familyi={K\bibinitperiod},
+           given={Tankala\bibnamedelima Pavan},
+           giveni={T\bibinitperiod\bibinitdelim P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=60e1671b89dc47463bcd83173b0cad4b}{%
+           family={Murthy},
+           familyi={M\bibinitperiod},
+           given={Rudra},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=de9c6b7657d08139e22b4c7655bcac19}{%
+           family={Bhattacharyya},
+           familyi={B\bibinitperiod},
+           given={Pushpak},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=450fdbcec88154f3319c5fc13321094f}{%
+           family={Dabre},
+           familyi={D\bibinitperiod},
+           given={Raj},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {arXiv}%
+      }
+      \strng{namehash}{f31d5fe342fec817056f792abe9a6996}
+      \strng{fullhash}{aac5c5cc8f273abde40db89e8b81f596}
+      \strng{fullhashraw}{aac5c5cc8f273abde40db89e8b81f596}
+      \strng{bibnamehash}{aac5c5cc8f273abde40db89e8b81f596}
+      \strng{authorbibnamehash}{aac5c5cc8f273abde40db89e8b81f596}
+      \strng{authornamehash}{f31d5fe342fec817056f792abe9a6996}
+      \strng{authorfullhash}{aac5c5cc8f273abde40db89e8b81f596}
+      \strng{authorfullhashraw}{aac5c5cc8f273abde40db89e8b81f596}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{abstract}{LLMs have demonstrated remarkable capability for understanding semantics, but they often struggle with understanding pragmatics. To demonstrate this fact, we release a Pragmatics Understanding Benchmark (PUB) dataset consisting of fourteen tasks in four pragmatics phenomena, namely, Implicature, Presupposition, Reference, and Deixis. We curated high-quality test sets for each task, consisting of Multiple Choice Question Answers (MCQA). PUB includes a total of 28k data points, 6.1k of which have been created by us, and the rest are adapted from existing datasets. We evaluated nine models varying in the number of parameters and type of training. Our study indicates that fine-tuning for instruction-following and chat significantly enhances the pragmatics capabilities of smaller language models. However, for larger models, the base versions perform comparably with their chat-adapted counterparts. Additionally, there is a noticeable performance gap between human capabilities and model capabilities. Furthermore, unlike the consistent performance of humans across various tasks, the models demonstrate variability in their proficiency, with performance levels fluctuating due to different hints and the complexities of tasks within the same dataset. Overall, the benchmark aims to provide a comprehensive evaluation of LLM's ability to handle real-world language tasks that require pragmatic reasoning.}
+      \field{month}{1}
+      \field{note}{arXiv:2401.07078 [cs]}
+      \field{shorttitle}{{PUB}}
+      \field{title}{{PUB}: {A} {Pragmatics} {Understanding} {Benchmark} for {Assessing} {LLMs}' {Pragmatics} {Capabilities}}
+      \field{urlday}{12}
+      \field{urlmonth}{2}
+      \field{urlyear}{2025}
+      \field{year}{2024}
+      \field{urldateera}{ce}
+      \verb{doi}
+      \verb 10.48550/arXiv.2401.07078
+      \endverb
+      \verb{file}
+      \verb Preprint PDF:C\:\\Users\\xchen\\Zotero\\storage\\WU34STKG\\Sravanthi et al. - 2024 - PUB A Pragmatics Understanding Benchmark for Assessing LLMs' Pragmatics Capabilities.pdf:application/pdf;Snapshot:C\:\\Users\\xchen\\Zotero\\storage\\C52DE3W4\\2401.html:text/html
+      \endverb
+      \verb{urlraw}
+      \verb http://arxiv.org/abs/2401.07078
+      \endverb
+      \verb{url}
+      \verb http://arxiv.org/abs/2401.07078
+      \endverb
+      \keyw{Computer Science - Computation and Language}
+    \endentry
+    \entry{tonneau_hateday_2025}{inproceedings}{}{}
+      \name{author}{7}{}{%
+        {{un=0,uniquepart=base,hash=c799d77b2bca57712966a11e70790c8e}{%
+           family={Tonneau},
+           familyi={T\bibinitperiod},
+           given={Manuel},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=fd3973e1f87840792621bcabd44f0f65}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Diyi},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8c562a420c61368cc9145016c6acab27}{%
+           family={Malhotra},
+           familyi={M\bibinitperiod},
+           given={Niyati},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=394c0113a3c84fb3103188844ca8e644}{%
+           family={Hale},
+           familyi={H\bibinitperiod},
+           given={Scott\bibnamedelima A.},
+           giveni={S\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=14050c1c8ee0e9e1c7ae0d106f56d2ec}{%
+           family={Fraiberger},
+           familyi={F\bibinitperiod},
+           given={Samuel},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a4ee234ef31b0b7f11b7519b9cdba4eb}{%
+           family={Orozco-Olvera},
+           familyi={O\bibinithyphendelim O\bibinitperiod},
+           given={Victor},
+           giveni={V\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ac25e0d7adb3ef6ecaa7e0e8e689f480}{%
+           family={Röttger},
+           familyi={R\bibinitperiod},
+           given={Paul},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+      }
+      \name{editor}{4}{}{%
+        {{hash=cb0803882fba28a6c7ecb519069a89de}{%
+           family={Che},
+           familyi={C\bibinitperiod},
+           given={Wanxiang},
+           giveni={W\bibinitperiod}}}%
+        {{hash=bfe9d325a7c90fcd2c57a7d9ff201524}{%
+           family={Nabende},
+           familyi={N\bibinitperiod},
+           given={Joyce},
+           giveni={J\bibinitperiod}}}%
+        {{hash=c36f9fc7c3f7617b9ee71cb8646c6f30}{%
+           family={Shutova},
+           familyi={S\bibinitperiod},
+           given={Ekaterina},
+           giveni={E\bibinitperiod}}}%
+        {{hash=25546e3752457eae386c91911a2fb5f8}{%
+           family={Pilehvar},
+           familyi={P\bibinitperiod},
+           given={Mohammad\bibnamedelima Taher},
+           giveni={M\bibinitperiod\bibinitdelim T\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Vienna, Austria}%
+      }
+      \list{publisher}{1}{%
+        {Association for Computational Linguistics}%
+      }
+      \strng{namehash}{6580c3b3909b2519e51b093f342a360f}
+      \strng{fullhash}{d5334ff6a723a6de67f46a813635bfd5}
+      \strng{fullhashraw}{d5334ff6a723a6de67f46a813635bfd5}
+      \strng{bibnamehash}{d5334ff6a723a6de67f46a813635bfd5}
+      \strng{authorbibnamehash}{d5334ff6a723a6de67f46a813635bfd5}
+      \strng{authornamehash}{6580c3b3909b2519e51b093f342a360f}
+      \strng{authorfullhash}{d5334ff6a723a6de67f46a813635bfd5}
+      \strng{authorfullhashraw}{d5334ff6a723a6de67f46a813635bfd5}
+      \strng{editorbibnamehash}{fbc5cc62b7fffb46f357f510b4531271}
+      \strng{editornamehash}{6810c318bea26b0d4170d243c1a0e7ee}
+      \strng{editorfullhash}{fbc5cc62b7fffb46f357f510b4531271}
+      \strng{editorfullhashraw}{fbc5cc62b7fffb46f357f510b4531271}
+      \field{sortinit}{T}
+      \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{abstract}{To address the global challenge of online hate speech, prior research has developed detection models to flag such content on social media. However, due to systematic biases in evaluation datasets, the real-world effectiveness of these models remains unclear, particularly across geographies. We introduce HateDay, the first global hate speech dataset representative of social media settings, constructed from a random sample of all tweets posted on September 21, 2022 and covering eight languages and four English-speaking countries. Using HateDay, we uncover substantial variation in the prevalence and composition of hate speech across languages and regions. We show that evaluations on academic datasets greatly overestimate real-world detection performance, which we find is very low, especially for non-European languages. Our analysis identifies key drivers of this gap, including models' difficulty to distinguish hate from offensive speech and a mismatch between the target groups emphasized in academic datasets and those most frequently targeted in real-world settings. We argue that poor model performance makes public models ill-suited for automatic hate speech moderation and find that high moderation rates are only achievable with substantial human oversight. Our results underscore the need to evaluate detection systems on data that reflects the complexity and diversity of real-world social media.}
+      \field{booktitle}{Proceedings of the 63rd {Annual} {Meeting} of the {Association} for {Computational} {Linguistics} ({Volume} 1: {Long} {Papers})}
+      \field{isbn}{979-8-89176-251-0}
+      \field{month}{7}
+      \field{shorttitle}{{HateDay}}
+      \field{title}{{HateDay}: {Insights} from a {Global} {Hate} {Speech} {Dataset} {Representative} of a {Day} on {Twitter}}
+      \field{urlday}{4}
+      \field{urlmonth}{4}
+      \field{urlyear}{2026}
+      \field{year}{2025}
+      \field{urldateera}{ce}
+      \field{pages}{2297\bibrangedash 2321}
+      \range{pages}{25}
+      \verb{doi}
+      \verb 10.18653/v1/2025.acl-long.115
+      \endverb
+      \verb{file}
+      \verb Full Text PDF:C\:\\Users\\xchen\\Zotero\\storage\\CJINZ7T7\\Tonneau et al. - 2025 - HateDay Insights from a Global Hate Speech Dataset Representative of a Day on Twitter.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://aclanthology.org/2025.acl-long.115/
+      \endverb
+      \verb{url}
+      \verb https://aclanthology.org/2025.acl-long.115/
+      \endverb
+    \endentry
+    \entry{unger_conversational_2025}{misc}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=e878b5e0486e25da99e7765a8540f041}{%
+           family={Unger},
+           familyi={U\bibinitperiod},
+           given={Christoph},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ee42b0ca10e6335e7d0b333d9fd8205d}{%
+           family={Buschmeier},
+           familyi={B\bibinitperiod},
+           given={Hendrik},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {arXiv}%
+      }
+      \strng{namehash}{51c8251e62430880cd7f35385e0253aa}
+      \strng{fullhash}{51c8251e62430880cd7f35385e0253aa}
+      \strng{fullhashraw}{51c8251e62430880cd7f35385e0253aa}
+      \strng{bibnamehash}{51c8251e62430880cd7f35385e0253aa}
+      \strng{authorbibnamehash}{51c8251e62430880cd7f35385e0253aa}
+      \strng{authornamehash}{51c8251e62430880cd7f35385e0253aa}
+      \strng{authorfullhash}{51c8251e62430880cd7f35385e0253aa}
+      \strng{authorfullhashraw}{51c8251e62430880cd7f35385e0253aa}
+      \field{sortinit}{U}
+      \field{sortinithash}{6901a00e45705986ee5e7ca9fd39adca}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{abstract}{Recent advances in Bayesian probability theory and its application to cognitive science in combination with the development of a new generation of computational tools and methods for probabilistic computation have led to a 'probabilistic turn' in pragmatics and semantics. In particular, the framework of Rational Speech Act theory has been developed to model broadly Gricean accounts of pragmatic phenomena in Bayesian terms, starting with fairly simple reference games and covering ever more complex communicative exchanges such as verbal syllogistic reasoning. This paper explores in which way a similar Bayesian approach might be applied to relevance-theoretic pragmatics (Sperber \& Wilson, 1995) by study a paradigmatic pragmatic phenomenon: the communication of implicit meaning by ways of (conversational) implicatures.}
+      \field{month}{9}
+      \field{note}{arXiv:2509.22354 [cs]}
+      \field{shorttitle}{Conversational {Implicatures}}
+      \field{title}{Conversational {Implicatures}: {Modelling} {Relevance} {Theory} {Probabilistically}}
+      \field{urlday}{27}
+      \field{urlmonth}{12}
+      \field{urlyear}{2025}
+      \field{year}{2025}
+      \field{urldateera}{ce}
+      \verb{doi}
+      \verb 10.48550/arXiv.2509.22354
+      \endverb
+      \verb{file}
+      \verb Preprint PDF:C\:\\Users\\xchen\\Zotero\\storage\\YIF8SIG8\\Unger and Buschmeier - 2025 - Conversational Implicatures Modelling Relevance Theory Probabilistically.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb http://arxiv.org/abs/2509.22354
+      \endverb
+      \verb{url}
+      \verb http://arxiv.org/abs/2509.22354
+      \endverb
+      \keyw{Computer Science - Computation and Language}
+    \endentry
+    \entry{yadav_tox-bart_2024}{inproceedings}{}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=929e8645d16bb2c4c09586769a4792e3}{%
+           family={Yadav},
+           familyi={Y\bibinitperiod},
+           given={Neemesh},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1ff89f89b8ac099839d9901ca6d56d73}{%
+           family={Masud},
+           familyi={M\bibinitperiod},
+           given={Sarah},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b7308166692afe17c3e8cad29f3a206b}{%
+           family={Goyal},
+           familyi={G\bibinitperiod},
+           given={Vikram},
+           giveni={V\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=dbe5532cd643bc6511330e076c8b65cf}{%
+           family={Akhtar},
+           familyi={A\bibinitperiod},
+           given={Md\bibnamedelima Shad},
+           giveni={M\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=12ef4925945d218592da34e0e46c4eb4}{%
+           family={Chakraborty},
+           familyi={C\bibinitperiod},
+           given={Tanmoy},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+      }
+      \name{editor}{3}{}{%
+        {{hash=1bcfba9c9362ce7af988775a8d5e1b80}{%
+           family={Ku},
+           familyi={K\bibinitperiod},
+           given={Lun-Wei},
+           giveni={L\bibinithyphendelim W\bibinitperiod}}}%
+        {{hash=5545e7248fbadb25de1f672f6cd846dc}{%
+           family={Martins},
+           familyi={M\bibinitperiod},
+           given={Andre},
+           giveni={A\bibinitperiod}}}%
+        {{hash=d353c169cbdb6171b51ab4026427e690}{%
+           family={Srikumar},
+           familyi={S\bibinitperiod},
+           given={Vivek},
+           giveni={V\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Bangkok, Thailand}%
+      }
+      \list{publisher}{1}{%
+        {Association for Computational Linguistics}%
+      }
+      \strng{namehash}{36552b42e948abbbab856768f83ef68b}
+      \strng{fullhash}{30ba3c3db9f79c8a812c9dfda8b7f630}
+      \strng{fullhashraw}{30ba3c3db9f79c8a812c9dfda8b7f630}
+      \strng{bibnamehash}{30ba3c3db9f79c8a812c9dfda8b7f630}
+      \strng{authorbibnamehash}{30ba3c3db9f79c8a812c9dfda8b7f630}
+      \strng{authornamehash}{36552b42e948abbbab856768f83ef68b}
+      \strng{authorfullhash}{30ba3c3db9f79c8a812c9dfda8b7f630}
+      \strng{authorfullhashraw}{30ba3c3db9f79c8a812c9dfda8b7f630}
+      \strng{editorbibnamehash}{62d396a0f210c1554518cd993b9e4997}
+      \strng{editornamehash}{62d396a0f210c1554518cd993b9e4997}
+      \strng{editorfullhash}{62d396a0f210c1554518cd993b9e4997}
+      \strng{editorfullhashraw}{62d396a0f210c1554518cd993b9e4997}
+      \field{sortinit}{Y}
+      \field{sortinithash}{fd67ad5a9ef0f7456bdd9aab10fe1495}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{abstract}{Employing language models to generate explanations for an incoming implicit hate post is an active area of research. The explanation is intended to make explicit the underlying stereotype and aid content moderators. The training often combines top-k relevant knowledge graph (KG) tuples to provide world knowledge and improve performance on standard metrics. Interestingly, our study presents conflicting evidence for the role of the quality of KG tuples in generating implicit explanations. Consequently, simpler models incorporating external toxicity signals outperform KG-infused models. Compared to the KG-based setup, we observe a comparable performance for SBIC (LatentHatred) datasets with a performance variation of +0.44 (+0.49), +1.83 (-1.56), and -4.59 (+0.77) in BLEU, ROUGE-L, and BERTScore. Further human evaluation and error analysis reveal that our proposed setup produces more precise explanations than zero-shot GPT-3.5, highlighting the intricate nature of the task.}
+      \field{booktitle}{Findings of the {Association} for {Computational} {Linguistics}: {ACL} 2024}
+      \field{month}{8}
+      \field{shorttitle}{Tox-{BART}}
+      \field{title}{Tox-{BART}: {Leveraging} {Toxicity} {Attributes} for {Explanation} {Generation} of {Implicit} {Hate} {Speech}}
+      \field{urlday}{21}
+      \field{urlmonth}{4}
+      \field{urlyear}{2025}
+      \field{year}{2024}
+      \field{urldateera}{ce}
+      \field{pages}{13967\bibrangedash 13983}
+      \range{pages}{17}
+      \verb{doi}
+      \verb 10.18653/v1/2024.findings-acl.831
+      \endverb
+      \verb{file}
+      \verb Full Text PDF:C\:\\Users\\xchen\\Zotero\\storage\\IUUG8LJH\\Yadav et al. - 2024 - Tox-BART Leveraging Toxicity Attributes for Explanation Generation of Implicit Hate Speech.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://aclanthology.org/2024.findings-acl.831/
+      \endverb
+      \verb{url}
+      \verb https://aclanthology.org/2024.findings-acl.831/
+      \endverb
+    \endentry
+    \entry{yang_socially_2025}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=6ff611991cba7ee48521ab941158ac2f}{%
+           family={Yang},
+           familyi={Y\bibinitperiod},
+           given={Diyi},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=460909209014ce11714ba7d75523ebc8}{%
+           family={Hovy},
+           familyi={H\bibinitperiod},
+           given={Dirk},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=453dbaae6267b6b55c5b9531d3eed911}{%
+           family={Jurgens},
+           familyi={J\bibinitperiod},
+           given={David},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=63bd895d4fbba2d503bc308d763e44d4}{%
+           family={Plank},
+           familyi={P\bibinitperiod},
+           given={Barbara},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{7bbfd71951e77fbbdb3f12e1919069c5}
+      \strng{fullhash}{bfeea6480b8024fb921fec17c446154b}
+      \strng{fullhashraw}{bfeea6480b8024fb921fec17c446154b}
+      \strng{bibnamehash}{bfeea6480b8024fb921fec17c446154b}
+      \strng{authorbibnamehash}{bfeea6480b8024fb921fec17c446154b}
+      \strng{authornamehash}{7bbfd71951e77fbbdb3f12e1919069c5}
+      \strng{authorfullhash}{bfeea6480b8024fb921fec17c446154b}
+      \strng{authorfullhashraw}{bfeea6480b8024fb921fec17c446154b}
+      \field{sortinit}{Y}
+      \field{sortinithash}{fd67ad5a9ef0f7456bdd9aab10fe1495}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{abstract}{Language technologies have advanced substantially, particularly with the introduction of large language models. However, these advancements can exacerbate several issues that models have traditionally faced, including bias, evaluation, and risk. In this perspective piece, we argue that many of these issues share a common core: a lack of awareness of the social factors, interactions, and implications of the social environment in which NLP operates. We call this social awareness. While NLP is improving at addressing linguistic issues, there has been relatively limited progress in incorporating social awareness into models to work in all situations for all users. Integrating social awareness into NLP will improve the naturalness, usefulness, and safety of applications while also opening up new applications. Today, we are only at the start of a new, important era in the field.}
+      \field{issn}{0891-2017}
+      \field{journaltitle}{Computational Linguistics}
+      \field{month}{6}
+      \field{number}{2}
+      \field{shorttitle}{Socially {Aware} {Language} {Technologies}}
+      \field{title}{Socially {Aware} {Language} {Technologies}: {Perspectives} and {Practices}}
+      \field{urlday}{13}
+      \field{urlmonth}{11}
+      \field{urlyear}{2025}
+      \field{volume}{51}
+      \field{year}{2025}
+      \field{urldateera}{ce}
+      \field{pages}{689\bibrangedash 703}
+      \range{pages}{15}
+      \verb{doi}
+      \verb 10.1162/coli_a_00556
+      \endverb
+      \verb{file}
+      \verb Full Text PDF:C\:\\Users\\xchen\\Zotero\\storage\\GRYJKV82\\Yang et al. - 2025 - Socially Aware Language Technologies Perspectives and Practices.pdf:application/pdf;Snapshot:C\:\\Users\\xchen\\Zotero\\storage\\G75PVBYH\\Socially-Aware-Language-Technologies-Perspectives.html:text/html
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1162/coli_a_00556
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1162/coli_a_00556
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

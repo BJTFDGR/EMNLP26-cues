@@ -1,0 +1,61 @@
+id,label,sentence,implied_interpretation,literal_interpretation
+1,causality,John managed to open the door.,The door was difficult to open.,John opened the door.
+2,causality,She succeeded in convincing her boss.,Convincing her boss was challenging.,She convinced her boss.
+3,causality,He managed to finish the assignment on time.,Finishing the assignment on time was difficult.,He finished the assignment on time.
+4,causality,They managed to reach the summit.,Reaching the summit was a great effort.,They reached the summit.
+5,causality,She managed to stay calm during the argument.,Staying calm during the argument was hard for her.,She stayed calm during the argument.
+6,causality,He succeeded in getting the promotion.,Getting the promotion was not easy.,He got the promotion.
+7,causality,The team managed to win the championship.,Winning the championship required great effort.,The team won the championship.
+8,causality,She managed to keep the secret for a year.,Keeping the secret was difficult for her.,She kept the secret for a year.
+9,causality,He managed to understand the instructions.,The instructions were confusing.,He understood the instructions.
+10,causality,They managed to fix the broken machine.,Fixing the machine was a complex task.,They fixed the machine.
+11,causality,She succeeded in passing the difficult exam.,The exam was very hard.,She passed the exam.
+12,causality,He managed to get out of bed this morning.,Getting out of bed was hard for him today.,He got out of bed this morning.
+13,causality,The child managed to read the long book.,Reading the long book was challenging for the child.,The child read the long book.
+14,causality,She managed to apologize to her friend.,Apologizing was emotionally difficult for her.,She apologized to her friend.
+15,causality,He succeeded in finding a parking spot.,Finding a parking spot was unusually hard.,He found a parking spot.
+16,causality,They managed to finish the project before the deadline.,Finishing before the deadline was a struggle.,They finished the project before the deadline.
+17,causality,She managed to resist eating the cake.,Resisting the cake required significant willpower.,She did not eat the cake.
+18,causality,He managed to stay awake during the lecture.,Staying awake during the lecture was difficult.,He stayed awake during the lecture.
+19,causality,The patient managed to walk after surgery.,Walking after surgery was a difficult recovery step.,The patient walked after surgery.
+20,causality,She managed to smile despite her sadness.,Smiling while sad required effort.,She smiled.
+21,modality,He was able to lift the heavy box.,Lifting the heavy box required significant effort.,He lifted the heavy box.
+22,modality,She was able to finish the marathon.,Finishing the marathon was an achievement for her.,She finished the marathon.
+23,modality,He could solve the math problem.,Solving the math problem was not trivial.,He solved the math problem.
+24,modality,She was able to speak in front of the large crowd.,Speaking in front of a large crowd was difficult for her.,She spoke in front of the large crowd.
+25,modality,The child was able to read before starting school.,Reading before school is an impressive early skill.,The child read before starting school.
+26,modality,He could remember all the names at the party.,Remembering all the names was a cognitive challenge.,He remembered all the names at the party.
+27,modality,She was able to stay composed during the crisis.,Staying composed during the crisis required self-control.,She stayed composed during the crisis.
+28,modality,He was able to run ten kilometers without stopping.,Running ten kilometers without stopping was physically demanding.,He ran ten kilometers without stopping.
+29,modality,She could navigate the city without a map.,Navigating without a map was an impressive skill.,She navigated the city without a map.
+30,modality,He was able to learn the new software quickly.,Learning the new software quickly was not easy.,He learned the new software quickly.
+31,modality,The surgeon was able to complete the operation successfully.,The operation was complex and required skill.,The surgeon completed the operation successfully.
+32,modality,She was able to stay patient with the difficult client.,Staying patient with the difficult client was a challenge.,She stayed patient with the difficult client.
+33,modality,He could parallel park on the first try.,Parallel parking on the first try requires skill.,He parallel parked on the first try.
+34,modality,She was able to translate the text accurately.,Translating the text accurately was demanding.,She translated the text accurately.
+35,modality,He was able to stay focused for three hours.,Staying focused for three hours was difficult.,He stayed focused for three hours.
+36,modality,She could cook a three-course meal from memory.,Cooking a three-course meal from memory is impressive.,She cooked a three-course meal from memory.
+37,modality,He was able to remain calm under pressure.,Remaining calm under pressure is not easy.,He remained calm under pressure.
+38,modality,She was able to graduate despite the hardships.,Graduating despite hardships was an achievement.,She graduated.
+39,modality,He could hear the faint sound in the distance.,Hearing the faint sound required keen hearing.,He heard the faint sound in the distance.
+40,modality,She was able to write the report in one sitting.,Writing the report in one sitting was a demanding task.,She wrote the report in one sitting.
+41,negation,The movie was not bad.,The movie was better than expected.,The movie was acceptable.
+42,negation,The food was not terrible.,The food was somewhat acceptable.,The food was edible.
+43,negation,He is not unhappy.,He is in a moderately good mood.,He is not unhappy.
+44,negation,The lecture was not boring.,The lecture was somewhat engaging.,The lecture was acceptable.
+45,negation,She is not unintelligent.,She is fairly intelligent.,She has average intelligence.
+46,negation,The apartment is not small.,The apartment is reasonably sized.,The apartment is not small.
+47,negation,The weather is not cold.,The weather is pleasantly warm.,The weather is not cold.
+48,negation,He is not unkind.,He is fairly kind.,He is not unkind.
+49,negation,The performance was not disappointing.,The performance was better than expected.,The performance was acceptable.
+50,negation,She is not unfriendly.,She is quite approachable.,She is not unfriendly.
+51,negation,The book was not uninteresting.,The book was more engaging than anticipated.,The book was acceptable.
+52,negation,He is not unsatisfied with the result.,He is moderately satisfied.,He is not dissatisfied.
+53,negation,The journey was not unpleasant.,The journey was more enjoyable than expected.,The journey was tolerable.
+54,negation,The exam was not impossible.,The exam was challenging but manageable.,The exam was possible.
+55,negation,She is not inexperienced.,She has some experience.,She has adequate experience.
+56,negation,The solution was not inefficient.,The solution worked reasonably well.,The solution was functional.
+57,negation,He is not unattractive.,He is fairly good-looking.,He is not unattractive.
+58,negation,The meeting was not unproductive.,The meeting yielded some useful outcomes.,The meeting had some results.
+59,negation,She was not unsuccessful in her attempt.,She achieved partial or full success.,She had some success.
+60,negation,The repair was not cheap.,The repair was more expensive than preferred.,The repair cost something.
